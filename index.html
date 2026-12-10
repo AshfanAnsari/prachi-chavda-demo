@@ -1,0 +1,3890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23E8437D'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23FFFFFF'%3EPC%3C/text%3E%3C/svg%3E">
+<title>Prachi Chavda — Automobile, Motorsports &amp; Lifestyle Creator</title>
+<meta name="description" content="Prachi Chavda (@prachichavda) — Automobile, Motorsports &amp; Lifestyle creator in India documenting her BMW F30 328i build on PROJECT F30.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta property="og:title" content="Prachi Chavda — Automobile, Motorsports &amp; Lifestyle Creator">
+<meta property="og:description" content="Automobile, Motorsports, Lifestyle, and everything cool — follow @prachichavda and watch PROJECT F30 on YouTube.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Prachi Chavda",
+      "alternateName": "@prachichavda",
+      "description": "Automobile, motorsports, and lifestyle creator in India documenting her BMW F30 328i build series PROJECT F30.",
+      "nationality": "IN",
+      "sameAs": [
+        "https://www.instagram.com/prachichavda",
+        "https://youtube.com/@lifeandcarswithprachi"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Prachi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prachi Chavda (@prachichavda) is an automobile, motorsports, and lifestyle creator based in India with 193,775 Instagram followers across 803 posts, and part of the @creators.at.collective fam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Project F30?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PROJECT F30 is her build series following her BMW F30 328i, documented in public on her YouTube channel @lifeandcarswithprachi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I watch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can watch the PROJECT F30 build series on YouTube (@lifeandcarswithprachi) and follow automobile, motorsports, and lifestyle updates on Instagram (@prachichavda)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do brand collabs work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brands can submit an enquiry through the collab form on this site with their campaign type and brief. In this demo preview, the multi-step form collects your enquiry details for Prachi Chavda to review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is she on YouTube and Instagram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. She posts the PROJECT F30 series on YouTube at @lifeandcarswithprachi and shares reels, updates, and lifestyle content on Instagram at @prachichavda."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   FONTS — local vendored Baloo 2 (display) + Plus Jakarta Sans (body)
+   Instrument Serif retired for this build.
+============================================================ */
+@font-face {
+  font-family: 'Baloo 2';
+  src: url('fonts/Baloo2[wght].ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('fonts/PlusJakartaSans.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('fonts/PlusJakartaSans-Italic.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ============================================================
+   TOKENS — Nas-inspired calm off-white system + Prachi Chavda rani pink
+============================================================ */
+:root {
+  --bg: #FAF5EE;
+  --card: #FFFFFF;
+  --surface: #F3EAE0;
+  --ink: #1D1710;
+  --muted: #6E6459;
+  --pink: #E8437D;
+  --pink-hover: #D2326A;
+  --pink-soft: #F375A1;
+  --pink-tint: #FCE8F0;
+  --plum: #1B1420;
+
+  /* Support palette — mascots, card art & highlights ONLY (never buttons) */
+  --teal: #1FA8A0;
+  --sunny: #F5B841;
+  --lilac: #8B7BD8;
+  --coral: #FF7A59;
+  --sky: #4AAFF3;
+
+  --line: rgba(29, 23, 16, 0.09);
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --shadow: 0 20px 52px rgba(29, 23, 16, 0.06), 0 3px 12px rgba(29, 23, 16, 0.04);
+  --shadow-lg: 0 28px 70px rgba(29, 23, 16, 0.10), 0 4px 14px rgba(29, 23, 16, 0.05);
+
+  --display: 'Baloo 2', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --radius-card: 24px;
+  --radius-hero: 28px;
+  --maxw: 1160px;
+
+  /* Spacing scale: 8 / 16 / 24 / 40 / 64 / 96 */
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 40px;
+  --s5: 64px;
+  --s6: 96px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: auto; background: var(--bg); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection { background: var(--pink); color: #FFFFFF; }
+
+:focus-visible {
+  outline: 2.5px solid var(--pink);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: min(var(--maxw), calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.section-pad { padding: var(--s6) 0; }
+
+h1, h2, h3, .display {
+  font-family: var(--display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+
+h2 {
+  font-size: clamp(36px, 4.6vw, 56px);
+  margin-bottom: var(--s2);
+}
+
+.sub-lead {
+  font-size: clamp(16px, 1.3vw, 18px);
+  color: var(--muted);
+  max-width: 56ch;
+}
+
+.kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink);
+  margin-bottom: var(--s2);
+}
+
+/* ============================================================
+   PILL BUTTONS — Nas construction (attached circular icon badge)
+============================================================ */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  min-height: 48px;
+  padding: 6px 6px 6px 22px;
+  transition: transform 0.28s var(--ease), background-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  white-space: nowrap;
+}
+
+.pill-btn .badge-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: transform 0.28s var(--ease);
+}
+
+.pill-btn:hover { transform: translateY(-2px); }
+.pill-btn:hover .badge-circle { transform: translateX(2px); }
+.pill-btn:active { transform: translateY(0); }
+
+/* Primary: pink fill, white text, lighter-pink circle chevron */
+.pill-btn--primary {
+  background: var(--pink);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(232, 67, 125, 0.24);
+}
+.pill-btn--primary:hover {
+  background: var(--pink-hover);
+  box-shadow: 0 14px 28px rgba(232, 67, 125, 0.30);
+}
+.pill-btn--primary .badge-circle {
+  background: rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+}
+
+/* Secondary: ink fill, white text, grey circle arrow */
+.pill-btn--ink {
+  background: var(--ink);
+  color: #FFFFFF;
+}
+.pill-btn--ink:hover { background: #0D0A07; }
+.pill-btn--ink .badge-circle {
+  background: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+}
+
+/* White inverse: for closing pink band */
+.pill-btn--white {
+  background: #FFFFFF;
+  color: var(--pink);
+  box-shadow: 0 12px 30px rgba(29, 23, 16, 0.14);
+}
+.pill-btn--white:hover { background: #FFF8FB; }
+.pill-btn--white .badge-circle {
+  background: var(--pink-tint);
+  color: var(--pink);
+}
+
+/* Plain pill without trailing circle (used for small inline/compact actions) */
+.pill-btn--plain {
+  padding: 12px 22px;
+}
+
+/* ============================================================
+   SCROLL REVEAL
+============================================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   1. FLOATING PILL HEADER (shrink-free, adapts over dark section)
+============================================================ */
+.site-header {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(var(--maxw), calc(100% - 24px));
+  z-index: 60;
+  pointer-events: none;
+}
+
+.header-pill {
+  pointer-events: auto;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding: 8px 8px 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(18px) saturate(1.35);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 22px rgba(29, 23, 16, 0.06);
+  transition: background-color 0.35s var(--ease), border-color 0.35s var(--ease), box-shadow 0.35s var(--ease), color 0.35s var(--ease);
+}
+
+.header-pill.scrolled {
+  box-shadow: 0 14px 36px rgba(29, 23, 16, 0.11);
+}
+
+.header-pill.is-dark {
+  background: rgba(27, 20, 32, 0.86);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #FAF5EE;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  min-height: 44px;
+}
+
+.pc-disc {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--pink);
+  color: #FFFFFF;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  letter-spacing: -0.02em;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.header-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 4px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s var(--ease);
+}
+
+.header-pill.is-dark .header-nav a { color: rgba(250, 245, 238, 0.88); }
+.header-nav a:hover { color: var(--pink); }
+
+.header-cta {
+  min-height: 44px;
+  padding: 5px 5px 5px 18px;
+  font-size: 14px;
+}
+.header-cta .badge-circle {
+  width: 34px;
+  height: 34px;
+}
+
+/* ============================================================
+   2. HERO + MASCOT FIELD + 3D UNBOXING CARD
+============================================================ */
+.hero {
+  position: relative;
+  padding: 132px 0 var(--s5);
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 820px;
+  margin-inline: auto;
+}
+
+.hero h1 {
+  font-size: clamp(44px, 6.2vw, 76px);
+  line-height: 1.01;
+  color: var(--ink);
+  margin-bottom: var(--s3);
+}
+
+.hero-static-line { display: block; }
+
+.hero-morph-wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  min-height: 1.08em;
+  position: relative;
+}
+
+.morph-char {
+  display: inline-block;
+  transition: transform 0.42s var(--ease), opacity 0.38s var(--ease), color 0.55s var(--ease);
+}
+.morph-char.pre {
+  opacity: 0;
+  transform: translateY(10px);
+  color: var(--pink);
+}
+.morph-char.flash {
+  opacity: 1;
+  transform: translateY(0);
+  color: var(--pink);
+}
+.morph-char.settled {
+  opacity: 1;
+  transform: translateY(0);
+  color: var(--ink);
+}
+.morph-char.out {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* Hero YouTube link pill */
+.capture-wrap {
+  max-width: 520px;
+  margin: 0 auto var(--s5);
+}
+
+.capture-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 6px 6px 22px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.capture-label {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  font-family: var(--sans);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+/* Mascot field in hero */
+.mascot-field {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.pal-float {
+  position: absolute;
+  will-change: transform;
+  animation: palDrift var(--dur, 7s) cubic-bezier(0.45, 0, 0.55, 1) var(--delay, 0s) infinite alternate;
+}
+
+.pal-float.is-blur {
+  filter: blur(18px);
+  opacity: 0.30;
+  z-index: 0;
+}
+
+.pal-float.is-sharp {
+  filter: drop-shadow(0 14px 24px rgba(29, 23, 16, 0.12));
+  z-index: 2;
+}
+
+.glass-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px 9px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(18px) saturate(1.35);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 14px 36px rgba(29, 23, 16, 0.11);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.glass-note-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #FFFFFF;
+}
+
+@keyframes palDrift {
+  0%   { transform: translate3d(0, 0, 0) rotate(var(--r0, -4deg)); }
+  100% { transform: translate3d(var(--dx, 10px), var(--dy, -16px), 0) rotate(var(--r1, 5deg)); }
+}
+
+/* 3D Unboxing Card (re-homed inside rounded 28px white card) */
+.unbox-card {
+  position: relative;
+  z-index: 3;
+  background: var(--card);
+  border-radius: var(--radius-hero);
+  border: 1px solid rgba(29, 23, 16, 0.06);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  max-width: 980px;
+  margin-inline: auto;
+  height: clamp(310px, 46vw, 490px);
+}
+
+#heroCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.unbox-badge {
+  position: absolute;
+  left: 20px;
+  bottom: 18px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 8px 14px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.unbox-badge .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pink);
+}
+
+.unbox-fallback {
+  display: none;
+  height: 100%;
+  place-items: center;
+  padding: var(--s4);
+  color: var(--muted);
+}
+
+/* ============================================================
+   3. TOPIC MARQUEE STRIP
+============================================================ */
+.marquee-band {
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.marquee-inner {
+  width: min(var(--maxw), calc(100% - 32px));
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.marquee-label {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.marquee-viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+.marquee-viewport:hover .marquee-track { animation-play-state: paused; }
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.marquee-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pink);
+  flex: none;
+}
+
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ============================================================
+   4. OFFERS CAROUSEL (3-up Nas pattern)
+============================================================ */
+.offers-sec { text-align: center; }
+
+.offers-head {
+  max-width: 640px;
+  margin: 0 auto var(--s4);
+}
+
+.carousel-shell {
+  position: relative;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  padding: 18px 4px 28px;
+}
+
+.offers-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s3);
+  align-items: stretch;
+}
+
+.offer-card {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 32px 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s3);
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.35s var(--ease), opacity 0.35s var(--ease);
+  cursor: pointer;
+}
+
+/* Desktop 3-up centre emphasis */
+@media (min-width: 768px) {
+  .offer-card { opacity: 0.84; transform: scale(0.95); }
+  .offer-card.is-active {
+    opacity: 1;
+    transform: scale(1.03);
+    border-color: rgba(232, 67, 125, 0.35);
+    box-shadow: var(--shadow-lg);
+    z-index: 2;
+  }
+}
+
+.offer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.offer-mascot-wrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+}
+
+.offer-tag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.offer-card h3 {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.offer-lead {
+  font-size: 15.5px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.offer-list {
+  list-style: none;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.offer-list li {
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.offer-list li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pink);
+  margin-top: 8px;
+  flex: none;
+}
+
+.offer-apply {
+  align-self: flex-start;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.car-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.car-arrow:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+  transform: translateY(-1px);
+}
+
+.car-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.car-dot {
+  min-width: 44px;
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0 6px;
+  display: grid;
+  place-items: center;
+}
+.car-dot::before {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(29, 23, 16, 0.18);
+  transition: width 0.35s var(--ease), background-color 0.3s var(--ease);
+}
+.car-dot.is-active::before {
+  width: 30px;
+  background: var(--pink);
+}
+
+.offers-note {
+  margin-top: var(--s3);
+  font-size: 15px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* ============================================================
+   5. PROCESS (Reused pinned horizontal 4-stage scroll on desktop)
+============================================================ */
+.process-sec {
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.process-head {
+  padding-top: var(--s6);
+  padding-bottom: var(--s4);
+}
+
+.proc-pin {
+  overflow: hidden;
+  padding-bottom: var(--s3);
+}
+
+.proc-track {
+  display: flex;
+  gap: var(--s3);
+  width: max-content;
+  padding: 8px max(16px, calc((100vw - var(--maxw)) / 2)) 24px;
+}
+
+.proc-card {
+  width: min(390px, 82vw);
+  flex: none;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.proc-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--pink-tint);
+  color: var(--pink);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.proc-card h3 { font-size: 26px; }
+.proc-card p { font-size: 15px; color: var(--muted); }
+
+.proc-card ul {
+  list-style: none;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.proc-card li {
+  font-size: 14px;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.proc-card li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--pink);
+  flex: none;
+}
+
+.proc-progress-wrap {
+  padding-bottom: var(--s6);
+}
+
+.proc-bar-shell {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  padding: 22px 26px;
+  box-shadow: var(--shadow);
+}
+
+.proc-bar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.proc-bar-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.proc-bar-fill {
+  height: 100%;
+  width: 25%;
+  border-radius: 999px;
+  background: var(--pink);
+  transition: width 0.25s linear;
+}
+
+.proc-curve-svg {
+  width: 100%;
+  height: 76px;
+  display: block;
+  margin-top: 14px;
+}
+#revPath {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+}
+
+/* ============================================================
+   6. BEFORE / AFTER (Segmented pill tabs + messy vs calm panels)
+============================================================ */
+.ba-sec { text-align: center; }
+
+.ba-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  background: var(--ink);
+  padding: 6px;
+  border-radius: 999px;
+  margin: var(--s3) auto var(--s4);
+}
+
+.ba-tab {
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 20px;
+  min-height: 44px;
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+.ba-tab.is-active {
+  background: #FFFFFF;
+  color: var(--ink);
+}
+
+.ba-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s3);
+  text-align: left;
+}
+
+.ba-card {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.ba-card--before { background: #FBF7F2; }
+.ba-card--after {
+  background: #FFFFFF;
+  border-color: rgba(232, 67, 125, 0.24);
+}
+
+.ba-pill-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+.ba-pill-label.before {
+  background: rgba(255, 122, 89, 0.16);
+  color: #B43D20;
+}
+.ba-pill-label.after {
+  background: rgba(31, 168, 160, 0.15);
+  color: #137670;
+}
+
+.ba-card h3 { font-size: 24px; }
+
+.ba-mock {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 210px;
+  justify-content: center;
+}
+.ba-card--after .ba-mock {
+  background: #FAF5EE;
+  border: 1px solid var(--line);
+}
+
+.mock-row {
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13.5px;
+  border: 1px solid var(--line);
+}
+
+.mock-row.tilted-a { transform: rotate(-1.1deg); }
+.mock-row.tilted-b { transform: rotate(0.9deg); }
+
+.mock-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.mock-badge.warn { background: #FDE5DF; color: #B43D20; }
+.mock-badge.ok { background: #DFF5F3; color: #137670; }
+.mock-badge.pink { background: var(--pink-tint); color: var(--pink); }
+
+.ba-caption {
+  margin-top: var(--s3);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+/* ============================================================
+   7. THE STYLE LAB (3D PROJECT F30 bottle + presets)
+============================================================ */
+.lab-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto var(--s4);
+}
+.lab-head .sub-lead { margin-inline: auto; }
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: var(--s3);
+  align-items: stretch;
+}
+
+.lab-stage {
+  position: relative;
+  min-height: 480px;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+#labCanvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.lab-stage-tag {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+  pointer-events: none;
+}
+
+.lab-panel {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lab-panel h3 { font-size: 28px; margin-bottom: 6px; }
+.lab-panel .sub { font-size: 14.5px; color: var(--muted); margin-bottom: var(--s3); }
+
+.preset-dock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: var(--s3);
+}
+
+.preset {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  cursor: pointer;
+  font-family: var(--sans);
+  min-height: 56px;
+  transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.preset:hover { border-color: rgba(232, 67, 125, 0.45); }
+.preset.active {
+  border-color: var(--pink);
+  background: #FFFFFF;
+  box-shadow: 0 10px 26px rgba(232, 67, 125, 0.12);
+}
+
+.preset .swatch {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  flex: none;
+  border: 1px solid rgba(29, 23, 16, 0.14);
+}
+.preset b { font-size: 15px; display: block; color: var(--ink); }
+.preset span { font-size: 12.5px; color: var(--muted); }
+
+.metrics {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.metric-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+.metric-text small {
+  display: block;
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.metric { margin-bottom: 14px; }
+.metric .row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  margin-bottom: 6px;
+}
+.metric .row span { color: var(--muted); font-weight: 700; font-size: 12px; }
+
+.bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pink-soft), var(--pink));
+  transition: width 0.7s var(--ease);
+}
+
+.illustrative-note {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 9px 12px;
+  text-align: center;
+}
+
+/* ============================================================
+   8. WATCH (6 alternating rows linking to YouTube & Instagram @prachichavda)
+============================================================ */
+.learn-sec {
+  background: var(--surface);
+}
+
+.learn-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto var(--s5);
+}
+.learn-head .sub-lead { margin-inline: auto; }
+
+.learn-rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.learn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s4);
+  align-items: center;
+  background: var(--card);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  padding: 28px 32px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s var(--ease), border-color 0.25s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.learn-row:hover {
+  transform: translateY(-3px);
+  border-color: rgba(232, 67, 125, 0.40);
+  box-shadow: var(--shadow-lg);
+}
+
+.learn-row:nth-child(even) .learn-vis { order: 2; }
+.learn-row:nth-child(even) .learn-copy { order: 1; }
+
+.learn-vis {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.learn-vis-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.learn-vis-tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.learn-vis-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.learn-vis-line {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.learn-copy .kicker { margin-bottom: 8px; }
+.learn-copy h3 { font-size: clamp(24px, 2.5vw, 30px); margin-bottom: 10px; }
+.learn-copy p { font-size: 15.5px; color: var(--muted); margin-bottom: 16px; }
+
+.watch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--pink);
+}
+
+/* ============================================================
+   9. DARK SECTION (The page's ONE dark block: deep plum-ink)
+============================================================ */
+.dark-sec {
+  background: var(--plum);
+  color: #FAF5EE;
+  padding: var(--s6) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.dark-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s4);
+  flex-wrap: wrap;
+  margin-bottom: var(--s5);
+}
+
+.dark-copy {
+  max-width: 650px;
+}
+
+.dark-copy h2 {
+  color: #FFFFFF;
+  font-size: clamp(38px, 5vw, 64px);
+}
+
+.dark-copy p {
+  font-size: 17px;
+  color: rgba(250, 245, 238, 0.78);
+  margin-top: var(--s2);
+  max-width: 54ch;
+}
+
+.waving-pal-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line-dark);
+  border-radius: 20px;
+  padding: 14px 20px;
+}
+
+.waving-pal-box span {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: rgba(250, 245, 238, 0.85);
+}
+
+.pal-wave-arm {
+  transform-origin: 68px 54px;
+  animation: waveArm 1.8s ease-in-out infinite;
+}
+@keyframes waveArm {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-22deg); }
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s2);
+  border-top: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+  padding: var(--s4) 0;
+  margin-bottom: var(--s4);
+}
+
+.stat-item strong {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(24px, 2.8vw, 34px);
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.stat-item span {
+  font-size: 14px;
+  color: rgba(250, 245, 238, 0.72);
+}
+
+.dark-offers-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s3);
+  margin-bottom: var(--s5);
+}
+
+.dark-offer-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-card);
+  padding: 26px;
+}
+.dark-offer-box .kicker { margin-bottom: 6px; }
+.dark-offer-box h3 { font-size: 24px; color: #FFFFFF; margin-bottom: 8px; }
+.dark-offer-box p { font-size: 14.5px; color: rgba(250, 245, 238, 0.76); }
+
+.dark-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  flex-wrap: wrap;
+}
+
+.pc-seal-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pc-seal-svg {
+  width: 72px;
+  height: 72px;
+  flex: none;
+}
+
+.pc-seal-caption {
+  font-size: 13.5px;
+  color: rgba(250, 245, 238, 0.74);
+  max-width: 30ch;
+}
+
+/* ============================================================
+   10. CLOSING CTA BAND (Full-width rani pink band)
+============================================================ */
+.closing-band {
+  background: var(--pink);
+  color: #FFFFFF;
+  text-align: center;
+  padding: var(--s6) 0;
+}
+
+.closing-band h2 {
+  color: #FFFFFF;
+  font-size: clamp(38px, 5vw, 62px);
+  max-width: 16ch;
+  margin: 0 auto var(--s3);
+}
+
+/* ============================================================
+   11. FAQ (2-column: huge FAQ. left, single-open accordion right)
+============================================================ */
+.faq-grid {
+  display: grid;
+  grid-template-columns: 0.42fr 0.58fr;
+  gap: var(--s5);
+  align-items: start;
+}
+
+.faq-title {
+  font-size: clamp(56px, 7vw, 88px);
+  line-height: 0.95;
+  color: var(--ink);
+  position: sticky;
+  top: 100px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: var(--card);
+  border-radius: 20px;
+  border: 1.5px solid var(--line);
+  transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.faq-item.is-open {
+  border-color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.faq-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--sans);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  min-height: 60px;
+}
+
+.faq-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: transform 0.3s var(--ease), background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.faq-item.is-open .faq-icon {
+  background: var(--pink);
+  color: #FFFFFF;
+  transform: rotate(45deg);
+}
+
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s var(--ease);
+}
+.faq-item.is-open .faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+}
+
+.faq-panel p {
+  padding: 0 22px 20px;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ============================================================
+   12. FOOTER + PRIVACY & TERMS (India DPDP)
+============================================================ */
+.site-footer {
+  background: var(--card);
+  border-top: 1px solid var(--line);
+  padding: var(--s5) 0 var(--s4);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  gap: var(--s4);
+  padding-bottom: var(--s4);
+  border-bottom: 1px solid var(--line);
+}
+
+.footer-brand-line {
+  margin-top: 12px;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.footer-col h4 {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-col a,
+.footer-col button.link-btn {
+  background: none;
+  border: none;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  padding: 6px 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.footer-col a:hover,
+.footer-col button.link-btn:hover { color: var(--pink); }
+
+.legal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s3);
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-box {
+  background: var(--bg);
+  border-radius: 18px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+}
+
+.legal-box h4 {
+  font-family: var(--display);
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.legal-box p {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+.legal-box p:last-child { margin-bottom: 0; }
+
+.footer-bottom {
+  padding-top: var(--s3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 20px;
+}
+.footer-bottom-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 0;
+}
+.footer-bottom-links a:hover { color: var(--pink); }
+
+/* ============================================================
+   PERSISTENT FLOATING PILL (bottom-right, appears after hero)
+============================================================ */
+.float-pill {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 6px 6px 18px;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  transform: translateY(18px);
+  pointer-events: none;
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+}
+.float-pill.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.float-pill span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* ============================================================
+   INTAKE DRAWER (Reused 4-step drawer + Indian phone + DPDP consent)
+============================================================ */
+#backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(27, 20, 32, 0.45);
+  backdrop-filter: blur(4px);
+  z-index: 80;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+}
+#backdrop.open { opacity: 1; pointer-events: auto; }
+
+#drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100dvh;
+  width: min(470px, 100%);
+  z-index: 90;
+  background: var(--card);
+  border-left: 1px solid var(--line);
+  box-shadow: -28px 0 70px rgba(29, 23, 16, 0.18);
+  transform: translateX(105%);
+  transition: transform 0.45s var(--ease);
+  display: flex;
+  flex-direction: column;
+  padding: 28px 28px 24px;
+  overflow-y: auto;
+}
+#drawer.open { transform: translateX(0); }
+
+.d-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+.d-head .kicker { margin-bottom: 4px; }
+.d-head h3 { font-size: 28px; line-height: 1.1; }
+
+#dClose {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+#dClose:hover { border-color: var(--pink); color: var(--pink); }
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 22px;
+}
+.dots i {
+  width: 28px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--surface);
+  transition: background-color 0.25s var(--ease);
+}
+.dots i.on { background: var(--pink); }
+
+#dForm {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.d-step {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+}
+.d-step.active { display: flex; }
+
+.d-step label {
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.d-step input[type="text"],
+.d-step input[type="email"],
+.d-step input[type="tel"],
+.d-step textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--ink);
+  min-height: 50px;
+}
+.d-step textarea { min-height: 112px; resize: vertical; }
+.d-step input[aria-invalid="true"],
+.d-step textarea[aria-invalid="true"] {
+  border-color: var(--pink);
+  background: #FFF7FA;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  min-height: 44px;
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+.chip.sel {
+  border-color: var(--pink);
+  background: var(--pink-tint);
+  color: var(--pink-hover);
+}
+
+.consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.consent-row input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  accent-color: var(--pink);
+  margin-top: 2px;
+  cursor: pointer;
+}
+.consent-row span {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.d-error {
+  margin-top: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--pink-hover);
+  min-height: 20px;
+}
+
+.d-nav {
+  margin-top: auto;
+  padding-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+.d-nav .pill-btn { flex: 1; }
+
+.d-success {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 36px 8px;
+  gap: 14px;
+}
+.d-success.active { display: flex; }
+
+.d-success .tick {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--pink);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+}
+.d-success h4 { font-family: var(--display); font-size: 28px; }
+.d-success p { font-size: 15px; color: var(--muted); max-width: 34ch; }
+
+/* ============================================================
+   RESPONSIVE — 390px phone-first rules
+============================================================ */
+@media (max-width: 767px) {
+  .section-pad { padding: var(--s5) 0; }
+  .header-nav, .brand-name { display: none; }
+  .header-pill { padding: 6px 6px 6px 10px; height: 56px; }
+  .header-cta { padding: 5px 5px 5px 14px; font-size: 13.5px; }
+
+  .hero { padding: 120px 0 var(--s4); }
+  .hero h1 { font-size: clamp(36px, 10.5vw, 48px); }
+  .capture-pill { padding: 5px 5px 5px 16px; }
+  .capture-label { font-size: 13px; }
+  .capture-pill .pill-btn { padding: 5px 5px 5px 14px; font-size: 14px; }
+
+  /* Keep hero mascots subtle & clear of text on 390px */
+  .pal-float.hide-sm { display: none; }
+  .pal-float.mob-top { top: 82px !important; }
+  /* One glass notification card stays on phone, in the gap above the 3D card */
+  .pal-float.mob-note { top: 344px !important; left: 14px !important; }
+  .pal-float.mob-top svg { width: 46px; height: 46px; }
+
+  /* Offers carousel -> 1-card horizontal slider on mobile */
+  .carousel-viewport { overflow: hidden; padding: 10px 0 18px; }
+  .offers-track {
+    display: flex;
+    gap: 0;
+    transition: transform 0.45s var(--ease);
+  }
+  .offer-card {
+    flex: 0 0 100%;
+    width: 100%;
+    padding: 26px 22px;
+  }
+
+  /* Process falls back to clean vertical stack on <768px (no scroll trap) */
+  .proc-track {
+    flex-direction: column;
+    width: 100%;
+    padding: 0 16px;
+  }
+  .proc-card { width: 100%; }
+
+  .ba-panels { grid-template-columns: minmax(0, 1fr); }
+  .ba-card { min-width: 0; }
+  .lab-grid { grid-template-columns: minmax(0, 1fr); }
+  .lab-stage { min-height: 340px; }
+  .lab-panel { padding: 24px 20px; }
+
+  .learn-row {
+    grid-template-columns: 1fr;
+    padding: 22px 20px;
+    gap: var(--s3);
+  }
+  .learn-row:nth-child(even) .learn-vis { order: 0; }
+  .learn-row:nth-child(even) .learn-copy { order: 0; }
+
+  .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+  .dark-offers-row { grid-template-columns: 1fr; }
+  .faq-grid { grid-template-columns: 1fr; gap: var(--s3); }
+  .faq-title { position: static; }
+
+  .footer-top { grid-template-columns: 1fr; gap: var(--s3); }
+  .legal-grid { grid-template-columns: 1fr; }
+
+  .float-pill { right: 12px; left: 12px; bottom: 12px; justify-content: space-between; }
+}
+
+/* ============================================================
+   REDUCED MOTION — static end states
+============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .pal-float, .marquee-track, .pal-wave-arm { animation: none !important; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .morph-char { transition: none; }
+  .bar i, .pill-btn, .offer-card { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     1. FLOATING PILL HEADER
+============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-pill" id="headerPill">
+    <a class="brand-mark" href="#hero" aria-label="Prachi Chavda home">
+      <span class="pc-disc" aria-hidden="true">PC</span>
+      <span class="brand-name">Prachi Chavda</span>
+    </a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#process">Project F30</a>
+      <a href="#learn">Watch</a>
+      <a href="#dark-section">About</a>
+      <a href="#offers" data-select-offer="2">Collab</a>
+    </nav>
+    <a class="pill-btn pill-btn--primary header-cta" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+      <span>Watch F30</span>
+      <span class="badge-circle" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- ============================================================
+       2. HERO + MASCOT FIELD + RE-HOMED 3D UNBOXING CARD
+  ============================================================ -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <!-- Mascot field: car-world SVG pals + floating glass cards + blurred depth copies -->
+    <div class="mascot-field" aria-hidden="true">
+      <!-- Blurred oversized depth shapes -->
+      <div class="pal-float is-blur hide-sm" style="top:36px; left:4%; --dur:9s; --delay:-1s; --dx:14px; --dy:18px; --r0:-8deg; --r1:6deg">
+        <svg width="150" height="150" viewBox="0 0 96 96"><circle cx="48" cy="48" r="34" fill="#1FA8A0"/></svg>
+      </div>
+      <div class="pal-float is-blur hide-sm" style="top:90px; right:3%; --dur:10s; --delay:-3s; --dx:-16px; --dy:14px; --r0:6deg; --r1:-8deg">
+        <svg width="165" height="165" viewBox="0 0 96 96"><rect x="14" y="22" width="68" height="60" rx="24" fill="#F5B841"/></svg>
+      </div>
+      <div class="pal-float is-blur" style="top:310px; left:52%; --dur:11s; --delay:-2s; --dx:10px; --dy:-14px; --r0:-4deg; --r1:4deg">
+        <svg width="130" height="130" viewBox="0 0 96 96"><circle cx="48" cy="48" r="36" fill="#FF7A59"/></svg>
+      </div>
+
+      <!-- 1. Teal Steering Wheel Pal (top-left) -->
+      <div class="pal-float is-sharp mob-top" style="top:102px; left:5%; --dur:6.4s; --delay:0s; --dx:8px; --dy:-12px; --r0:-6deg; --r1:4deg">
+        <svg width="68" height="68" viewBox="0 0 96 96" fill="none">
+          <circle cx="48" cy="48" r="34" fill="#1FA8A0"/>
+          <circle cx="48" cy="48" r="24" fill="#FAF5EE"/>
+          <rect x="16" y="43" width="64" height="10" rx="5" fill="#1FA8A0"/>
+          <rect x="43" y="48" width="10" height="32" rx="5" fill="#1FA8A0"/>
+          <rect x="44" y="13" width="8" height="11" rx="4" fill="#63CEC7"/>
+          <rect x="27" y="30" width="42" height="38" rx="16" fill="#1FA8A0"/>
+          <ellipse cx="39" cy="47" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+          <ellipse cx="57" cy="47" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+          <circle cx="40" cy="48" r="2.8" fill="#1D1710"/>
+          <circle cx="58" cy="48" r="2.8" fill="#1D1710"/>
+          <path d="M43 59c2.5 2.8 7.5 2.8 10 0" stroke="#1D1710" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 2. Sunny Helmet Pal (top-right) -->
+      <div class="pal-float is-sharp mob-top" style="top:108px; right:5%; --dur:7.2s; --delay:-1.8s; --dx:-10px; --dy:-14px; --r0:6deg; --r1:-5deg">
+        <svg width="70" height="70" viewBox="0 0 96 96" fill="none">
+          <path d="M16 52c0-20 14-36 34-36s30 14 30 33c0 16-8 29-24 31H28c-8 0-12-5-12-13V52z" fill="#F5B841"/>
+          <path d="M42 16h12v14H42z" fill="#D99B26"/>
+          <rect x="22" y="34" width="52" height="30" rx="13" fill="#2D2318"/>
+          <ellipse cx="38" cy="49" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+          <ellipse cx="58" cy="49" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+          <circle cx="39" cy="50" r="3.3" fill="#1D1710"/>
+          <circle cx="59" cy="50" r="3.3" fill="#1D1710"/>
+          <path d="M42 70c2.8 2.8 9.2 2.8 12 0" stroke="#1D1710" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 3. Floating Glass Notification Card 1 (mid-left) -->
+      <div class="pal-float glass-note mob-note" style="top:256px; left:3.5%; --dur:7.4s; --delay:-1.4s; --dx:10px; --dy:-10px; --r0:-2deg; --r1:2deg">
+        <span class="glass-note-dot" style="background:var(--pink)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span>New video · PROJECT F30</span>
+      </div>
+
+      <!-- 4. Floating Glass Notification Card 2 (mid-right) -->
+      <div class="pal-float glass-note hide-sm" style="top:248px; right:3.5%; --dur:7.9s; --delay:-2.2s; --dx:-10px; --dy:-12px; --r0:2deg; --r1:-2deg">
+        <span class="glass-note-dot" style="background:var(--teal)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </span>
+        <span>F30 build update</span>
+      </div>
+
+      <!-- 5. Lilac Chequered Flag Pal (lower-left) -->
+      <div class="pal-float is-sharp hide-sm" style="top:415px; left:4%; --dur:6.8s; --delay:-2.6s; --dx:12px; --dy:10px; --r0:-8deg; --r1:3deg">
+        <svg width="64" height="64" viewBox="0 0 96 96" fill="none">
+          <rect x="14" y="14" width="9" height="68" rx="4.5" fill="#6D5CC4"/>
+          <rect x="22" y="18" width="60" height="52" rx="16" fill="#8B7BD8"/>
+          <rect x="26" y="22" width="13" height="10" rx="3" fill="#FFFFFF"/>
+          <rect x="39" y="22" width="13" height="10" rx="3" fill="#2B2142"/>
+          <rect x="52" y="22" width="13" height="10" rx="3" fill="#FFFFFF"/>
+          <rect x="65" y="22" width="13" height="10" rx="3" fill="#2B2142"/>
+          <rect x="26" y="32" width="13" height="10" rx="3" fill="#2B2142"/>
+          <rect x="39" y="32" width="13" height="10" rx="3" fill="#FFFFFF"/>
+          <rect x="52" y="32" width="13" height="10" rx="3" fill="#2B2142"/>
+          <rect x="65" y="32" width="13" height="10" rx="3" fill="#FFFFFF"/>
+          <ellipse cx="42" cy="53" rx="6" ry="7.5" fill="#FFFFFF"/>
+          <ellipse cx="62" cy="53" rx="6" ry="7.5" fill="#FFFFFF"/>
+          <circle cx="43" cy="54" r="3" fill="#1D1710"/>
+          <circle cx="63" cy="54" r="3" fill="#1D1710"/>
+          <path d="M46 64c2.8 2.6 8.2 2.6 11 0" stroke="#1D1710" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 6. Coral Wrench Pal (lower-right) -->
+      <div class="pal-float is-sharp hide-sm" style="top:410px; right:4%; --dur:7.5s; --delay:-0.9s; --dx:-12px; --dy:12px; --r0:5deg; --r1:-6deg">
+        <svg width="66" height="66" viewBox="0 0 96 96" fill="none">
+          <path d="M31 14c-8 4-13 13-11 22 2 8 8 13 15 16v20c0 7 6 12 13 12s13-5 13-12V52c7-3 13-8 15-16 2-9-3-18-11-22l-6 14c-1 3-4 5-8 5h-6c-4 0-7-2-8-5L31 14z" fill="#FF7A59"/>
+          <rect x="28" y="38" width="40" height="42" rx="16" fill="#FF7A59"/>
+          <rect x="35" y="70" width="26" height="6" rx="3" fill="#FFA28B"/>
+          <ellipse cx="40" cy="51" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+          <ellipse cx="56" cy="51" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+          <circle cx="41" cy="52" r="2.8" fill="#1D1710"/>
+          <circle cx="57" cy="52" r="2.8" fill="#1D1710"/>
+          <path d="M43 62c2.5 2.6 7.5 2.6 10 0" stroke="#1D1710" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 7. Sky Camera Pal (bottom-left near card) -->
+      <div class="pal-float is-sharp hide-sm" style="top:580px; left:3%; --dur:8.1s; --delay:-3.4s; --dx:9px; --dy:-10px; --r0:4deg; --r1:-4deg">
+        <svg width="58" height="58" viewBox="0 0 96 96" fill="none">
+          <rect x="22" y="18" width="14" height="8" rx="4" fill="#2888CC"/>
+          <rect x="36" y="14" width="24" height="14" rx="7" fill="#4AAFF3"/>
+          <rect x="12" y="24" width="72" height="54" rx="20" fill="#4AAFF3"/>
+          <rect x="12" y="24" width="72" height="12" rx="6" fill="#9BD5FA" opacity="0.55"/>
+          <circle cx="71" cy="37" r="4" fill="#FFFFFF"/>
+          <circle cx="48" cy="53" r="21" fill="#2888CC"/>
+          <circle cx="48" cy="53" r="17" fill="#4AAFF3"/>
+          <ellipse cx="41" cy="51" rx="5" ry="6.8" fill="#FFFFFF"/>
+          <ellipse cx="55" cy="51" rx="5" ry="6.8" fill="#FFFFFF"/>
+          <circle cx="42" cy="52" r="2.6" fill="#1D1710"/>
+          <circle cx="56" cy="52" r="2.6" fill="#1D1710"/>
+          <path d="M43 62c2.5 2.4 7.5 2.4 10 0" stroke="#1D1710" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 8. Pink Play Button Pal (bottom-right near card) -->
+      <div class="pal-float is-sharp hide-sm" style="top:580px; right:3%; --dur:8.4s; --delay:-1.2s; --dx:-9px; --dy:-10px; --r0:-4deg; --r1:5deg">
+        <svg width="58" height="58" viewBox="0 0 96 96" fill="none">
+          <rect x="12" y="20" width="72" height="56" rx="20" fill="#E8437D"/>
+          <rect x="34" y="26" width="28" height="12" rx="6" fill="#F375A1"/>
+          <path d="M45 28.5l8 3.5-8 3.5v-7z" fill="#FFFFFF"/>
+          <ellipse cx="37" cy="52" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+          <ellipse cx="59" cy="52" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+          <circle cx="38" cy="53" r="3.2" fill="#1D1710"/>
+          <circle cx="60" cy="53" r="3.2" fill="#1D1710"/>
+          <path d="M42 66c3 3 9 3 12 0" stroke="#1D1710" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="kicker">AUTOMOBILE · MOTORSPORTS · LIFESTYLE</span>
+        <h1>
+          <span class="hero-static-line">Life, cars &amp;</span>
+          <span class="hero-morph-wrap" id="heroMorph" aria-label="everything cool, motorsport, the F30 build">
+            <span class="morph-char settled">e</span><span class="morph-char settled">v</span><span class="morph-char settled">e</span><span class="morph-char settled">r</span><span class="morph-char settled">y</span><span class="morph-char settled">t</span><span class="morph-char settled">h</span><span class="morph-char settled">i</span><span class="morph-char settled">n</span><span class="morph-char settled">g</span><span class="morph-char settled">&nbsp;</span><span class="morph-char settled">c</span><span class="morph-char settled">o</span><span class="morph-char settled">o</span><span class="morph-char settled">l</span><span class="morph-char settled">.</span>
+          </span>
+        </h1>
+
+        <div class="capture-wrap">
+          <div class="capture-pill">
+            <span class="capture-label">PROJECT F30 — the F30 328i build series</span>
+            <a class="pill-btn pill-btn--primary" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+              <span>Watch</span>
+              <span class="badge-circle" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Re-homed Three.js unboxing scene inside rounded 28px white card -->
+      <div class="unbox-card" id="unboxCard" aria-label="Interactive 3D PROJECT F30 unboxing preview">
+        <canvas id="heroCanvas"></canvas>
+        <div class="unbox-fallback" id="heroFallback">
+          <p>Interactive 3D PROJECT F30 preview — scroll to explore the build below.</p>
+        </div>
+        <div class="unbox-badge"><span class="dot" aria-hidden="true"></span>Scroll to reveal the build</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. TOPIC MARQUEE STRIP
+  ============================================================ -->
+  <section class="marquee-band" aria-label="What she shares">
+    <div class="marquee-inner">
+      <span class="marquee-label">What she shares:</span>
+      <div class="marquee-viewport">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Automobile</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span>Motorsports</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span>Lifestyle</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span>Project F30</span><span class="marquee-dot" aria-hidden="true"></span>
+            <span>Everything cool</span><span class="marquee-dot" aria-hidden="true"></span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Automobile</span><span class="marquee-dot"></span>
+            <span>Motorsports</span><span class="marquee-dot"></span>
+            <span>Lifestyle</span><span class="marquee-dot"></span>
+            <span>Project F30</span><span class="marquee-dot"></span>
+            <span>Everything cool</span><span class="marquee-dot"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. WAYS IN CAROUSEL (3-up Nas pattern)
+  ============================================================ -->
+  <section class="offers-sec section-pad" id="offers" aria-label="Ways in">
+    <div class="container">
+      <div class="offers-head reveal">
+        <span class="kicker">Start Here</span>
+        <h2>Start here. Three ways in.</h2>
+      </div>
+
+      <div class="carousel-shell" id="offersCarousel">
+        <div class="carousel-viewport" id="offersViewport">
+          <div class="offers-track" id="offersTrack">
+            <!-- (a) Watch Project F30 — Play button pal -->
+            <article class="offer-card is-active" data-slide="0">
+              <div class="offer-top">
+                <div class="offer-mascot-wrap" aria-hidden="true">
+                  <svg width="48" height="48" viewBox="0 0 96 96" fill="none">
+                    <rect x="12" y="20" width="72" height="56" rx="20" fill="#E8437D"/>
+                    <rect x="34" y="26" width="28" height="12" rx="6" fill="#F375A1"/>
+                    <path d="M45 28.5l8 3.5-8 3.5v-7z" fill="#FFFFFF"/>
+                    <ellipse cx="37" cy="52" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+                    <ellipse cx="59" cy="52" rx="6.5" ry="8.5" fill="#FFFFFF"/>
+                    <circle cx="38" cy="53" r="3.2" fill="#1D1710"/>
+                    <circle cx="60" cy="53" r="3.2" fill="#1D1710"/>
+                    <path d="M42 66c3 3 9 3 12 0" stroke="#1D1710" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="offer-tag">YouTube · @lifeandcarswithprachi</span>
+                <h3>Watch Project F30</h3>
+                <p class="offer-lead">The F30 328i build series on YouTube.</p>
+                <ul class="offer-list">
+                  <li>Follow her BMW F30 328i build step by step</li>
+                  <li>Episodes filmed from the driver’s seat &amp; garage</li>
+                  <li>Hosted on @lifeandcarswithprachi</li>
+                </ul>
+              </div>
+              <a class="pill-btn pill-btn--primary offer-apply" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+                <span>Watch</span>
+                <span class="badge-circle" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </a>
+            </article>
+
+            <!-- (b) Follow the daily drive — Camera pal -->
+            <article class="offer-card" data-slide="1">
+              <div class="offer-top">
+                <div class="offer-mascot-wrap" aria-hidden="true">
+                  <svg width="48" height="48" viewBox="0 0 96 96" fill="none">
+                    <rect x="22" y="18" width="14" height="8" rx="4" fill="#2888CC"/>
+                    <rect x="36" y="14" width="24" height="14" rx="7" fill="#4AAFF3"/>
+                    <rect x="12" y="24" width="72" height="54" rx="20" fill="#4AAFF3"/>
+                    <rect x="12" y="24" width="72" height="12" rx="6" fill="#9BD5FA" opacity="0.55"/>
+                    <circle cx="71" cy="37" r="4" fill="#FFFFFF"/>
+                    <circle cx="48" cy="53" r="21" fill="#2888CC"/>
+                    <circle cx="48" cy="53" r="17" fill="#4AAFF3"/>
+                    <ellipse cx="41" cy="51" rx="5" ry="6.8" fill="#FFFFFF"/>
+                    <ellipse cx="55" cy="51" rx="5" ry="6.8" fill="#FFFFFF"/>
+                    <circle cx="42" cy="52" r="2.6" fill="#1D1710"/>
+                    <circle cx="56" cy="52" r="2.6" fill="#1D1710"/>
+                    <path d="M43 62c2.5 2.4 7.5 2.4 10 0" stroke="#1D1710" stroke-width="2.6" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="offer-tag">Instagram · @prachichavda</span>
+                <h3>Follow the daily drive</h3>
+                <p class="offer-lead">Automobile, motorsports &amp; lifestyle on Instagram.</p>
+                <ul class="offer-list">
+                  <li>Reels, garage moments &amp; everything cool</li>
+                  <li>193,775 followers &amp; 803 posts from India</li>
+                  <li>Part of the @creators.at.collective fam</li>
+                </ul>
+              </div>
+              <a class="pill-btn pill-btn--primary offer-apply" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+                <span>Follow</span>
+                <span class="badge-circle" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </a>
+            </article>
+
+            <!-- (c) Brand collabs — Steering wheel pal -->
+            <article class="offer-card" data-slide="2">
+              <div class="offer-top">
+                <div class="offer-mascot-wrap" aria-hidden="true">
+                  <svg width="48" height="48" viewBox="0 0 96 96" fill="none">
+                    <circle cx="48" cy="48" r="34" fill="#1FA8A0"/>
+                    <circle cx="48" cy="48" r="24" fill="#F3EAE0"/>
+                    <rect x="16" y="43" width="64" height="10" rx="5" fill="#1FA8A0"/>
+                    <rect x="43" y="48" width="10" height="32" rx="5" fill="#1FA8A0"/>
+                    <rect x="44" y="13" width="8" height="11" rx="4" fill="#63CEC7"/>
+                    <rect x="27" y="30" width="42" height="38" rx="16" fill="#1FA8A0"/>
+                    <ellipse cx="39" cy="47" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+                    <ellipse cx="57" cy="47" rx="5.5" ry="7.2" fill="#FFFFFF"/>
+                    <circle cx="40" cy="48" r="2.8" fill="#1D1710"/>
+                    <circle cx="58" cy="48" r="2.8" fill="#1D1710"/>
+                    <path d="M43 59c2.5 2.8 7.5 2.8 10 0" stroke="#1D1710" stroke-width="2.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="offer-tag">Partnerships</span>
+                <h3>Brand collabs</h3>
+                <p class="offer-lead">For brands that fit the garage.</p>
+                <ul class="offer-list">
+                  <li>Automobile, motorsports, lifestyle &amp; events</li>
+                  <li>One structured brief instead of buried DMs</li>
+                  <li>Demo enquiry preview reviewed by Prachi Chavda</li>
+                </ul>
+              </div>
+              <button type="button" class="pill-btn pill-btn--primary offer-apply" data-open-drawer data-path="Brand collab">
+                <span>Enquire</span>
+                <span class="badge-circle" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button type="button" class="car-arrow" id="carPrev" aria-label="Previous card">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="car-dots" role="tablist" aria-label="Select card">
+            <button type="button" class="car-dot is-active" data-dot="0" role="tab" aria-selected="true" aria-label="Watch Project F30"></button>
+            <button type="button" class="car-dot" data-dot="1" role="tab" aria-selected="false" aria-label="Follow the daily drive"></button>
+            <button type="button" class="car-dot" data-dot="2" role="tab" aria-selected="false" aria-label="Brand collabs"></button>
+          </div>
+          <button type="button" class="car-arrow" id="carNext" aria-label="Next card">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <p class="offers-note">Start with PROJECT F30 on YouTube or send a brand collab enquiry directly.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. PROCESS (Reused pinned horizontal 4-stage scroll + pink progress line)
+  ============================================================ -->
+  <section class="process-sec" id="process" aria-label="Project F30 process">
+    <div class="container process-head reveal">
+      <span class="kicker">Project F30</span>
+      <h2>The build. One F30, documented.</h2>
+      <p class="sub-lead">Four stages the series follows in order — starting with her BMW F30 328i, the plan, the garage work, and time on the road.</p>
+    </div>
+
+    <div class="proc-pin">
+      <div class="proc-track" id="procTrack">
+        <article class="proc-card">
+          <span class="proc-num">01</span>
+          <h3>The car</h3>
+          <p>Starting with her BMW F30 328i — introducing the car and its baseline before the build begins.</p>
+          <ul>
+            <li>BMW F30 328i platform walkaround</li>
+            <li>Baseline look and starting point</li>
+            <li>Setting the premise for PROJECT F30</li>
+          </ul>
+        </article>
+
+        <article class="proc-card">
+          <span class="proc-num">02</span>
+          <h3>The plan</h3>
+          <p>Mapping out the direction, priorities, and order of stages before anything goes on the car.</p>
+          <ul>
+            <li>Defining the look and feel</li>
+            <li>Sequencing each stage intentionally</li>
+            <li>Sharing the thinking behind the build</li>
+          </ul>
+        </article>
+
+        <article class="proc-card">
+          <span class="proc-num">03</span>
+          <h3>The build</h3>
+          <p>Hands-on garage sessions and progress documented chapter by chapter as the F30 comes together.</p>
+          <ul>
+            <li>Filmed step by step in the garage</li>
+            <li>Real-time build progress updates</li>
+            <li>Shared across YouTube &amp; Instagram</li>
+          </ul>
+        </article>
+
+        <article class="proc-card">
+          <span class="proc-num">04</span>
+          <h3>The drive</h3>
+          <p>Getting out on the road with the F30 and sharing everyday driving, lifestyle, and everything cool.</p>
+          <ul>
+            <li>Real-world driving impressions</li>
+            <li>Daily life around the car</li>
+            <li>Stories from behind the wheel</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="container proc-progress-wrap">
+      <div class="proc-bar-shell">
+        <div class="proc-bar-top">
+          <span>Stage progress</span>
+          <span id="procStageLabel">01 — 04</span>
+        </div>
+        <div class="proc-bar-track" aria-hidden="true">
+          <div class="proc-bar-fill" id="procBarFill"></div>
+        </div>
+        <svg class="proc-curve-svg" viewBox="0 0 900 80" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,72 C140,68 250,58 370,46 C510,33 650,24 900,8" fill="none" stroke="#E9DFD3" stroke-width="8" stroke-linecap="round"/>
+          <path id="revPath" d="M0,72 C140,68 250,58 370,46 C510,33 650,24 900,8" fill="none" stroke="#E8437D" stroke-width="3.5" stroke-linecap="round"/>
+          <circle id="revDot" r="6" fill="#E8437D" cx="0" cy="72"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. BEFORE / AFTER (Segmented pill tabs + messy vs calm mockups)
+  ============================================================ -->
+  <section class="ba-sec section-pad" id="before-after" aria-label="Before and after comparison">
+    <div class="container">
+      <div class="reveal">
+        <span class="kicker">Before &amp; After</span>
+        <h2>A link in bio will never be the same.</h2>
+      </div>
+
+      <div class="ba-tabs" role="tablist" aria-label="Comparison scenarios">
+        <button type="button" class="ba-tab is-active" data-ba="yt" role="tab" aria-selected="true">One YouTube link</button>
+        <button type="button" class="ba-tab" data-ba="build" role="tab" aria-selected="false">No home for the build</button>
+        <button type="button" class="ba-tab" data-ba="dm" role="tab" aria-selected="false">Collabs in DM chaos</button>
+      </div>
+
+      <div class="ba-panels" id="baPanels" aria-live="polite">
+        <!-- Populated dynamically from BA_DATA (initialised with One YouTube link) -->
+      </div>
+
+      <p class="ba-caption">Illustrative — sample UI mockups showing workflow differences, not real enquiries or live stats.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. THE STYLE LAB (Reused 3D bottle + presets)
+  ============================================================ -->
+  <section class="section-pad" id="lab" aria-label="The Style Lab">
+    <div class="container">
+      <div class="lab-head reveal">
+        <span class="kicker">The Style Lab</span>
+        <h2>Try a build direction.</h2>
+        <p class="sub-lead">Illustrative PROJECT F30 merch &amp; style directions — switch presets to preview finish and vibe.</p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-stage reveal">
+          <canvas id="labCanvas" aria-label="Interactive 3D PROJECT F30 bottle preview"></canvas>
+          <span class="lab-stage-tag">Live 3D — move cursor to inspect</span>
+        </div>
+
+        <div class="lab-panel reveal">
+          <div>
+            <h3>PROJECT F30 Sandbox</h3>
+            <p class="sub">Switch directions to see the illustrative PROJECT F30 bottle change finish, label tint, and sample aesthetic.</p>
+            <div class="preset-dock" role="group" aria-label="Build style presets">
+              <button type="button" class="preset active" data-preset="street">
+                <span class="swatch" style="background:#F8F4EE"></span>
+                <span><b>Street Clean</b><span>Chalk white finish · pink cap · crisp daily spec</span></span>
+              </button>
+              <button type="button" class="preset" data-preset="track">
+                <span class="swatch" style="background:#1B1420"></span>
+                <span><b>Track Ready</b><span>Plum carbon matte · sunny cap · motorsport edge</span></span>
+              </button>
+              <button type="button" class="preset" data-preset="show">
+                <span class="swatch" style="background:#1FA8A0"></span>
+                <span><b>Show Spec</b><span>Frosted teal glass · clean cream label · showground look</span></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="metrics" aria-live="polite">
+            <p class="metric-text">
+              <span id="mPositioning">Street Clean — crisp daily spec</span>
+              <small id="mPrice">Illustrative style direction: PROJECT F30 Capsule (Sample A)</small>
+            </p>
+            <div class="metric">
+              <div class="row"><b>Road presence (illustrative)</b><span id="mStandoutVal">78 / 100</span></div>
+              <div class="bar"><i id="mStandout" style="width:78%"></i></div>
+            </div>
+            <div class="metric">
+              <div class="row"><b>Daily wearability (illustrative)</b><span id="mTrustVal">96 / 100</span></div>
+              <div class="bar"><i id="mTrust" style="width:96%"></i></div>
+            </div>
+            <p class="illustrative-note">Illustrative preview values — sample style directions only</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. WATCH (6 alternating rows linking to YouTube & Instagram @prachichavda)
+  ============================================================ -->
+  <section class="learn-sec section-pad" id="learn" aria-label="Watch from her feed and channel">
+    <div class="container">
+      <div class="learn-head reveal">
+        <span class="kicker">Feed &amp; Channel</span>
+        <h2>Watch. From her feed &amp; channel.</h2>
+        <p class="sub-lead">Everything across <strong style="color:var(--ink)">@lifeandcarswithprachi</strong> on YouTube and <strong style="color:var(--ink)">@prachichavda</strong> on Instagram.</p>
+      </div>
+
+      <div class="learn-rows">
+        <!-- 1. Project F30 (YouTube) -->
+        <a class="learn-row reveal" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 01 · YouTube</span>
+              <span class="learn-vis-tag" style="background:var(--pink)">PROJECT F30</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>BMW F30 328i build series</span><span style="color:var(--pink)">YouTube</span></div>
+              <div class="learn-vis-line"><span>@lifeandcarswithprachi</span><span style="color:var(--muted)">Full episodes</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">01 · Project F30</span>
+            <h3>The BMW F30 328i build series</h3>
+            <p>Follow the journey of her BMW F30 328i on YouTube — documented directly as the build takes shape chapter by chapter.</p>
+            <span class="watch-link">Watch on YouTube <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+
+        <!-- 2. Automobile -->
+        <a class="learn-row reveal" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 02 · Instagram</span>
+              <span class="learn-vis-tag" style="background:var(--teal)">Automobile</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>Car culture &amp; daily drives</span><span style="color:var(--teal)">Reels &amp; posts</span></div>
+              <div class="learn-vis-line"><span>Garage moments in India</span><span style="color:var(--muted)">@prachichavda</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">02 · Automobile</span>
+            <h3>Cars, drives &amp; garage life</h3>
+            <p>Short-form automotive reels, drives, and what happens around the car between longer YouTube episodes.</p>
+            <span class="watch-link">Follow on Instagram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+
+        <!-- 3. Motorsports -->
+        <a class="learn-row reveal" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 03 · Instagram</span>
+              <span class="learn-vis-tag" style="background:var(--sunny); color:#1D1710">Motorsports</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>Track &amp; motorsport energy</span><span style="color:#A16F0D">On the grid</span></div>
+              <div class="learn-vis-line"><span>Behind-the-scenes clips</span><span style="color:var(--muted)">@prachichavda</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">03 · Motorsports</span>
+            <h3>Motorsports &amp; paddock energy</h3>
+            <p>Moments from motorsport culture, fast weekends, and trackside clips shared straight to her Instagram feed.</p>
+            <span class="watch-link">Follow on Instagram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+
+        <!-- 4. Lifestyle -->
+        <a class="learn-row reveal" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 04 · Instagram</span>
+              <span class="learn-vis-tag" style="background:var(--lilac)">Lifestyle</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>Life outside the garage</span><span style="color:var(--lilac)">India</span></div>
+              <div class="learn-vis-line"><span>Day-to-day &amp; travel</span><span style="color:var(--muted)">@prachichavda</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">04 · Lifestyle</span>
+            <h3>Life in &amp; out of the driver’s seat</h3>
+            <p>The lifestyle side of her world — everyday moments, shoots, and places around the cars across India.</p>
+            <span class="watch-link">Follow on Instagram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+
+        <!-- 5. Everything cool -->
+        <a class="learn-row reveal" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 05 · Instagram</span>
+              <span class="learn-vis-tag" style="background:var(--coral)">Everything Cool</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>Visuals, shoots &amp; cool finds</span><span style="color:#C24A2D">On feed</span></div>
+              <div class="learn-vis-line"><span>Culture beyond one lane</span><span style="color:var(--muted)">@prachichavda</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">05 · Everything Cool</span>
+            <h3>And everything cool</h3>
+            <p>Creative frames, finds, and everything cool that fits her perspective — posted directly for her community.</p>
+            <span class="watch-link">Follow on Instagram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+
+        <!-- 6. Creators Collective -->
+        <a class="learn-row reveal" href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">
+          <div class="learn-vis" aria-hidden="true">
+            <div class="learn-vis-head">
+              <span>Topic 06 · Community</span>
+              <span class="learn-vis-tag" style="background:var(--sky)">Creators Collective</span>
+            </div>
+            <div class="learn-vis-bars">
+              <div class="learn-vis-line"><span>@creators.at.collective fam</span><span style="color:#1E7BBF">Community</span></div>
+              <div class="learn-vis-line"><span>Creators &amp; collaborations</span><span style="color:var(--muted)">India</span></div>
+            </div>
+          </div>
+          <div class="learn-copy">
+            <span class="kicker">06 · Creators Collective</span>
+            <h3>Part of @creators.at.collective fam</h3>
+            <p>Creating alongside the @creators.at.collective community — connecting car culture with creator culture in India.</p>
+            <span class="watch-link">See on Instagram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. DARK SECTION (The page's ONE dark block: deep plum-ink #1B1420)
+  ============================================================ -->
+  <section class="dark-sec" id="dark-section" aria-label="About Prachi Chavda">
+    <div class="container">
+      <div class="dark-top">
+        <div class="dark-copy reveal">
+          <span class="kicker">Direct Creator</span>
+          <h2>One creator. No noise.</h2>
+          <p>She documents the build herself — her BMW F30 328i, motorsports, lifestyle, and everything cool, shared directly across Instagram and YouTube.</p>
+        </div>
+
+        <div class="waving-pal-box reveal">
+          <svg width="76" height="72" viewBox="0 0 110 96" fill="none" aria-hidden="true">
+            <!-- Waving little lilac hand -->
+            <g class="pal-wave-arm">
+              <path d="M72 52c10-6 18-16 20-24" stroke="#A79AE6" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="93" cy="26" r="6" fill="#A79AE6"/>
+            </g>
+            <!-- Helmet-style waving pal -->
+            <path d="M16 52c0-20 13-35 31-35s29 13 29 32c0 15-8 27-23 29H27c-7 0-11-5-11-12V52z" fill="#8B7BD8"/>
+            <rect x="22" y="34" width="48" height="28" rx="12" fill="#1B1420"/>
+            <ellipse cx="37" cy="48" rx="6" ry="7.8" fill="#FFFFFF"/>
+            <ellipse cx="55" cy="48" rx="6" ry="7.8" fill="#FFFFFF"/>
+            <circle cx="38" cy="49" r="3" fill="#1D1710"/>
+            <circle cx="56" cy="49" r="3" fill="#1D1710"/>
+            <path d="M40 68c3 2.8 9 2.8 12 0" stroke="#1D1710" stroke-width="2.8" stroke-linecap="round"/>
+          </svg>
+          <span>Hey! Come see<br>the F30.</span>
+        </div>
+      </div>
+
+      <!-- Big stat row using ONLY real facts -->
+      <div class="stats-row reveal">
+        <div class="stat-item">
+          <strong>193,775</strong>
+          <span>followers on Instagram</span>
+        </div>
+        <div class="stat-item">
+          <strong>803</strong>
+          <span>posts</span>
+        </div>
+        <div class="stat-item">
+          <strong>1 F30 328i</strong>
+          <span>build</span>
+        </div>
+        <div class="stat-item">
+          <strong>2 platforms</strong>
+          <span>Instagram + YouTube</span>
+        </div>
+      </div>
+
+      <!-- Summary rows -->
+      <div class="dark-offers-row reveal">
+        <div class="dark-offer-box">
+          <span class="kicker">Series 01</span>
+          <h3>PROJECT F30 on YouTube</h3>
+          <p>Watch her BMW F30 328i build series unfold on @lifeandcarswithprachi — filmed directly in her own voice.</p>
+        </div>
+        <div class="dark-offer-box">
+          <span class="kicker">Channel 02</span>
+          <h3>Instagram &amp; Collabs</h3>
+          <p>Automobile, motorsports, lifestyle, and everything cool on @prachichavda, part of @creators.at.collective fam.</p>
+        </div>
+      </div>
+
+      <div class="dark-bottom reveal">
+        <div class="pc-seal-mini">
+          <svg class="pc-seal-svg" viewBox="0 0 200 200" role="img" aria-label="PC monogram seal">
+            <circle cx="100" cy="100" r="94" fill="#E8437D"/>
+            <circle cx="100" cy="100" r="94" fill="none" stroke="#B62659" stroke-width="3"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#FCE8F0" stroke-width="2" stroke-dasharray="4 6"/>
+            <circle cx="100" cy="100" r="68" fill="#D2326A"/>
+            <text x="100" y="114" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="56" fill="#FFFFFF">PC</text>
+            <text x="100" y="142" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#FCE8F0">INDIA</text>
+          </svg>
+          <span class="pc-seal-caption">Prachi Chavda (@prachichavda) — building her F30 328i in public.</span>
+        </div>
+
+        <a class="pill-btn pill-btn--primary" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+          <span>Watch on YouTube</span>
+          <span class="badge-circle" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       10. CLOSING CTA BAND (Full-width pink band)
+  ============================================================ -->
+  <section class="closing-band" aria-label="Brand collab enquiry">
+    <div class="container reveal">
+      <h2>Got a collab for the garage?</h2>
+      <button type="button" class="pill-btn pill-btn--white" data-open-drawer data-path="Brand collab">
+        <span>Brand collab enquiry</span>
+        <span class="badge-circle" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       11. FAQ (2-column: huge FAQ. left, single-open accordion right)
+  ============================================================ -->
+  <section class="section-pad" id="faq" aria-label="Frequently asked questions">
+    <div class="container faq-grid">
+      <div class="reveal">
+        <h2 class="faq-title">FAQ.</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item is-open">
+          <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-a-1">
+            <span>Who is Prachi?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faq-a-1">
+            <div class="faq-panel-inner">
+              <p>Prachi Chavda (@prachichavda) is an automobile, motorsports, and lifestyle creator based in India with 193,775 Instagram followers across 803 posts, and part of the @creators.at.collective fam.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a-2">
+            <span>What is Project F30?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faq-a-2">
+            <div class="faq-panel-inner">
+              <p>PROJECT F30 is her build series following her BMW F30 328i, documented in public on her YouTube channel @lifeandcarswithprachi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a-3">
+            <span>Where can I watch?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faq-a-3">
+            <div class="faq-panel-inner">
+              <p>You can watch the PROJECT F30 build series on YouTube (@lifeandcarswithprachi) and follow automobile, motorsports, and lifestyle updates on Instagram (@prachichavda).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a-4">
+            <span>How do brand collabs work?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faq-a-4">
+            <div class="faq-panel-inner">
+              <p>Brands can submit an enquiry through the collab form on this site with their campaign type and brief. In this demo preview, the multi-step form collects your enquiry details for Prachi Chavda to review.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a-5">
+            <span>Is she on YouTube and Instagram?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faq-a-5">
+            <div class="faq-panel-inner">
+              <p>Yes. She posts the PROJECT F30 series on YouTube at @lifeandcarswithprachi and shares reels, updates, and lifestyle content on Instagram at @prachichavda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     12. FOOTER + INDIA DPDP PRIVACY & TERMS
+============================================================ -->
+<footer class="site-footer" id="siteFooter">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a class="brand-mark" href="#hero">
+          <span class="pc-disc" aria-hidden="true">PC</span>
+          <span class="brand-name" style="display:inline">Prachi Chavda</span>
+        </a>
+        <p class="footer-brand-line">Automobile · Motorsports · Lifestyle — @prachichavda</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#process">Project F30</a></li>
+          <li><a href="#learn">Watch</a></li>
+          <li><a href="#lab">Style Lab</a></li>
+          <li><a href="#dark-section">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/prachichavda" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">YouTube</a></li>
+          <li><button type="button" class="link-btn" data-open-drawer data-path="Brand collab">Collab enquiry</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="legal-grid">
+      <section class="legal-box" id="privacy" aria-label="Privacy Policy">
+        <h4>Privacy (India DPDP)</h4>
+        <p><strong>Minimum fields:</strong> Only the name, brand or company, collab type, brief, 10-digit mobile, email, and optional Instagram handle you submit are collected for your collab enquiry.</p>
+        <p><strong>Consent &amp; deletion:</strong> You give explicit consent before submitting. You can request deletion of your enquiry data at any time.</p>
+        <p><strong>Grievance Officer:</strong> [Grievance Officer name &amp; email — to be filled before launch]</p>
+      </section>
+
+      <section class="legal-box" id="terms" aria-label="Terms">
+        <h4>Terms</h4>
+        <p><strong>Enquiries only:</strong> This site collects brand collab enquiries only; scope and deliverables are agreed directly outside this website.</p>
+        <p><strong>Illustrative previews:</strong> Style Lab presets, scores, and Before/After mockups are illustrative UI examples, not live stats or project specifications.</p>
+      </section>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Prachi Chavda</span>
+      <div class="footer-bottom-links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     PERSISTENT FLOATING PILL (appears after hero, hides at footer)
+============================================================ -->
+<div class="float-pill" id="floatPill" aria-hidden="true">
+  <span>Watch PROJECT F30</span>
+  <a class="pill-btn pill-btn--primary" style="min-height:42px; padding:4px 4px 4px 16px; font-size:14px" href="https://youtube.com/@lifeandcarswithprachi" target="_blank" rel="noopener">
+    <span>Watch</span>
+    <span class="badge-circle" style="width:32px; height:32px" aria-hidden="true">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </span>
+  </a>
+</div>
+
+<!-- ============================================================
+     REUSED 4-STEP INTAKE DRAWER (Brand collab enquiry + validation + DPDP consent)
+============================================================ -->
+<div id="backdrop"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <div class="d-head">
+    <div>
+      <span class="kicker" id="dKicker">Brand Collab</span>
+      <h3 id="dTitle">Brand collab enquiry</h3>
+    </div>
+    <button type="button" id="dClose" aria-label="Close enquiry form">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <div class="dots" id="dDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+  <form id="dForm" novalidate>
+    <div class="d-step active" data-step="1">
+      <label for="fName">First — what's your full name?</label>
+      <input id="fName" type="text" autocomplete="name" placeholder="Your full name" required>
+      <label>Collab type</label>
+      <div class="chips" id="offerChips" role="group" aria-label="Collab type">
+        <button type="button" class="chip sel" data-offer="Brand collab">Brand collab</button>
+        <button type="button" class="chip" data-offer="Event">Event</button>
+        <button type="button" class="chip" data-offer="Content">Content</button>
+        <button type="button" class="chip" data-offer="Other">Other</button>
+      </div>
+    </div>
+
+    <div class="d-step" data-step="2">
+      <label for="fBrand">Brand or company name</label>
+      <input id="fBrand" type="text" autocomplete="organization" placeholder="e.g. Brand, agency, or event name">
+    </div>
+
+    <div class="d-step" data-step="3">
+      <label for="fMessage">Message — what do you have in mind?</label>
+      <textarea id="fMessage" placeholder="Share campaign goals, dates, or how it fits the garage…"></textarea>
+    </div>
+
+    <div class="d-step" data-step="4">
+      <label for="fPhone">10-digit Indian mobile number</label>
+      <input id="fPhone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="9876543210" required>
+
+      <label for="fEmail">Email address</label>
+      <input id="fEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+      <label for="fInsta">Instagram handle (optional)</label>
+      <input id="fInsta" type="text" placeholder="@yourbrand">
+
+      <label class="consent-row" for="fConsent">
+        <input id="fConsent" type="checkbox" required>
+        <span>I consent to Prachi Chavda reviewing this enquiry and contacting me on phone, email, or Instagram in line with the Privacy Policy.</span>
+      </label>
+    </div>
+
+    <div class="d-error" id="dError" role="alert" aria-live="assertive"></div>
+
+    <div class="d-nav">
+      <button type="button" class="pill-btn pill-btn--ink pill-btn--plain" id="dBack" style="flex:0.65">Back</button>
+      <button type="button" class="pill-btn pill-btn--primary pill-btn--plain" id="dNext">Continue</button>
+    </div>
+  </form>
+
+  <div class="d-success" id="dSuccess">
+    <span class="tick" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+    </span>
+    <h4>Enquiry received</h4>
+    <p>Demo preview complete — in production this goes straight to Prachi Chavda.</p>
+    <button type="button" class="pill-btn pill-btn--primary pill-btn--plain" id="dDone">Done</button>
+  </div>
+</aside>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ============================================================
+   LENIS + GSAP SCROLL CHOREOGRAPHY
+============================================================ */
+gsap.registerPlugin(ScrollTrigger);
+let lenis = null;
+if (!reduced && window.Lenis) {
+  lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+/* Smooth anchor navigation + optional offer pre-selection */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (a.dataset.selectOffer !== undefined) {
+      setOfferSlide(Number(a.dataset.selectOffer));
+    }
+    if (id.length > 1 && document.querySelector(id)) {
+      e.preventDefault();
+      if (lenis) lenis.scrollTo(id, { offset: -70, duration: 1.1 });
+      else document.querySelector(id).scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+    }
+  });
+});
+
+/* ============================================================
+   HEADER SHADOW + DARK SECTION INVERT + PERSISTENT FLOATING PILL
+============================================================ */
+const headerPill = document.getElementById('headerPill');
+const darkSec = document.getElementById('dark-section');
+const heroSec = document.getElementById('hero');
+const footerSec = document.getElementById('siteFooter');
+const floatPill = document.getElementById('floatPill');
+
+addEventListener('scroll', () => {
+  headerPill.classList.toggle('scrolled', scrollY > 18);
+}, { passive: true });
+
+if ('IntersectionObserver' in window) {
+  const darkObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      headerPill.classList.toggle('is-dark', entry.isIntersecting);
+    });
+  }, { rootMargin: '-32px 0px -86% 0px', threshold: 0 });
+  darkObs.observe(darkSec);
+
+  let heroOut = false;
+  let footerIn = false;
+  const syncFloatPill = () => {
+    const show = heroOut && !footerIn;
+    floatPill.classList.toggle('is-visible', show);
+    floatPill.setAttribute('aria-hidden', String(!show));
+  };
+  new IntersectionObserver(entries => {
+    heroOut = !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0;
+    syncFloatPill();
+  }, { threshold: 0.08 }).observe(heroSec);
+  new IntersectionObserver(entries => {
+    footerIn = entries[0].isIntersecting;
+    syncFloatPill();
+  }, { threshold: 0.05 }).observe(footerSec);
+}
+
+/* Subtle 14px reveal via IntersectionObserver */
+if (!reduced && 'IntersectionObserver' in window) {
+  const revObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        revObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+} else {
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+}
+
+/* ============================================================
+   HERO ROTATING TAIL (letter-morph ~5s cycle, incoming letters flash pink)
+============================================================ */
+const heroMorphEl = document.getElementById('heroMorph');
+const HERO_TAILS = ['everything cool.', 'motorsport.', 'the F30 build.'];
+let tailIdx = 0;
+
+function renderMorphTail(text, animate = true) {
+  heroMorphEl.innerHTML = '';
+  const chars = [...text].map(ch => {
+    const s = document.createElement('span');
+    s.className = 'morph-char ' + (animate ? 'pre' : 'settled');
+    s.innerHTML = ch === ' ' ? '&nbsp;' : ch;
+    heroMorphEl.appendChild(s);
+    return s;
+  });
+  if (!animate) return;
+  chars.forEach((s, i) => {
+    setTimeout(() => {
+      s.classList.remove('pre');
+      s.classList.add('flash');
+      setTimeout(() => {
+        s.classList.remove('flash');
+        s.classList.add('settled');
+      }, 420);
+    }, i * 26);
+  });
+}
+
+if (!reduced) {
+  setInterval(() => {
+    const oldChars = [...heroMorphEl.children];
+    oldChars.forEach((c, i) => {
+      setTimeout(() => c.classList.add('out'), i * 16);
+    });
+    const wait = Math.min(340, oldChars.length * 16 + 160);
+    setTimeout(() => {
+      tailIdx = (tailIdx + 1) % HERO_TAILS.length;
+      renderMorphTail(HERO_TAILS[tailIdx], true);
+    }, wait);
+  }, 5000);
+}
+
+/* Email pattern retained for enquiry drawer validation */
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/* ============================================================
+   3D SCENE 1: RE-HOMED & RETHEMED PROJECT F30 UNBOXING CARD
+============================================================ */
+function canvasTexture(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.anisotropy = 4; t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const std = (color, rough = 0.5, metal = 0) => new THREE.MeshStandardMaterial({ color, roughness: rough, metalness: metal });
+
+const unboxState = { progress: reduced ? 0.85 : 0.28, mouseX: 0, mouseY: 0, tmx: 0, tmy: 0, visible: true };
+
+function initHeroThree() {
+  const card = document.getElementById('unboxCard');
+  const canvas = document.getElementById('heroCanvas');
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+  } catch (err) {
+    canvas.style.display = 'none';
+    document.getElementById('heroFallback').style.display = 'grid';
+    return;
+  }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.06;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xFFFFFF);
+  const camera = new THREE.PerspectiveCamera(34, 16 / 9, 0.1, 60);
+  camera.position.set(0, 1.45, 7.2);
+
+  import('./vendor/RoomEnvironment.js').then(m => {
+    try {
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      scene.environment = pmrem.fromScene(new m.RoomEnvironment(), 0.04).texture;
+      pmrem.dispose();
+    } catch (_) {}
+  }).catch(() => {});
+
+  const key = new THREE.DirectionalLight(0xffffff, 2.4);
+  key.position.set(4, 7, 5); key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024); key.shadow.radius = 5; key.shadow.bias = -0.0004;
+  scene.add(key);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xF3EAE0, 0.95));
+  const fill = new THREE.DirectionalLight(0xFCE8F0, 0.65); fill.position.set(-5, 3, 2); scene.add(fill);
+
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(7, 48), new THREE.ShadowMaterial({ opacity: 0.08 }));
+  ground.rotation.x = -Math.PI / 2; ground.position.y = -1.25; ground.receiveShadow = true;
+  scene.add(ground);
+
+  const boxGroup = new THREE.Group();
+  boxGroup.position.set(0, -0.35, 0);
+  scene.add(boxGroup);
+
+  /* Garage crate base + rani pink ribbon + raised PROJECT F30 plate */
+  const base = new THREE.Mesh(new THREE.BoxGeometry(2.25, 0.85, 1.65), std(0xD9B68C, 0.72));
+  base.position.y = -0.425; base.castShadow = base.receiveShadow = true; boxGroup.add(base);
+
+  const baseRibbon = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.86, 1.67), std(0xE8437D, 0.32, 0.15));
+  baseRibbon.position.y = -0.425; boxGroup.add(baseRibbon);
+
+  const f30PlateTex = canvasTexture(512, 180, (g, w, h) => {
+    g.fillStyle = '#1B1420'; g.fillRect(0, 0, w, h);
+    g.strokeStyle = '#E8437D'; g.lineWidth = 10; g.strokeRect(10, 10, w - 20, h - 20);
+    g.fillStyle = '#FFFFFF'; g.font = 'bold 54px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText('PROJECT F30', w / 2, h / 2 - 14);
+    g.fillStyle = '#F375A1'; g.font = 'bold 24px sans-serif';
+    g.fillText('BMW F30 328i', w / 2, h / 2 + 34);
+  });
+  const plateMat = new THREE.MeshStandardMaterial({ map: f30PlateTex, roughness: 0.35 });
+  const frontPlate = new THREE.Mesh(new THREE.BoxGeometry(1.04, 0.37, 0.03), [
+    std(0x1B1420, 0.4), std(0x1B1420, 0.4), std(0x1B1420, 0.4), std(0x1B1420, 0.4),
+    plateMat, std(0x1B1420, 0.4)
+  ]);
+  frontPlate.position.set(0, -0.425, 0.855); boxGroup.add(frontPlate);
+
+  const trim = new THREE.Mesh(new THREE.BoxGeometry(2.29, 0.05, 1.69), std(0xE8437D, 0.35, 0.12));
+  trim.position.y = 0.02; boxGroup.add(trim);
+
+  const innerGlow = new THREE.Mesh(new THREE.PlaneGeometry(2.05, 1.45),
+    new THREE.MeshBasicMaterial({ color: 0xFCE8F0, transparent: true, opacity: 0.3 }));
+  innerGlow.rotation.x = -Math.PI / 2; innerGlow.position.y = 0.03; boxGroup.add(innerGlow);
+
+  /* Lid with pink ribbon + PROJECT F30 tag */
+  const lidPivot = new THREE.Group(); lidPivot.position.set(0, 0.05, -0.82); boxGroup.add(lidPivot);
+  const lid = new THREE.Mesh(new THREE.BoxGeometry(2.35, 0.16, 1.75), std(0xE5C69F, 0.65));
+  lid.position.set(0, 0.08, 0.86); lid.castShadow = true; lidPivot.add(lid);
+  const lidBand = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.175, 1.77), std(0xE8437D, 0.3, 0.15));
+  lidBand.position.copy(lid.position); lidPivot.add(lidBand);
+  const lidPlate = new THREE.Mesh(new THREE.BoxGeometry(1.06, 0.03, 0.38), [
+    std(0x1B1420, 0.4), std(0x1B1420, 0.4), plateMat, plateMat, std(0x1B1420, 0.4), std(0x1B1420, 0.4)
+  ]);
+  lidPlate.position.set(0, 0.175, 0.86); lidPivot.add(lidPlate);
+
+  /* Artifacts popping out in support colours + pink */
+  const artifacts = new THREE.Group(); boxGroup.add(artifacts);
+  function addArtifact(mesh, endPos, endRot, delay) {
+    mesh.position.set(0, 0.08, 0); mesh.scale.setScalar(0.001);
+    mesh.userData = { endPos, endRot, delay };
+    artifacts.add(mesh);
+  }
+
+  /* 1. Pink PC medallion */
+  const medTex = canvasTexture(512, 512, g => {
+    g.fillStyle = '#E8437D'; g.fillRect(0, 0, 512, 512);
+    g.strokeStyle = '#FCE8F0'; g.lineWidth = 12; g.beginPath(); g.arc(256, 256, 218, 0, 7); g.stroke();
+    g.fillStyle = '#FFFFFF'; g.font = 'bold 210px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText('PC', 256, 266);
+  });
+  const medallion = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.35, 0.35, 0.08, 48),
+    [std(0xD2326A, 0.35, 0.2), new THREE.MeshStandardMaterial({ map: medTex, roughness: 0.32 }), std(0xD2326A, 0.35, 0.2)]
+  );
+  medallion.rotation.x = Math.PI / 2; medallion.castShadow = true;
+  addArtifact(medallion, new THREE.Vector3(-1.35, 1.38, 0.35), new THREE.Euler(0.3, -0.45, 0.15), 0.02);
+
+  /* 2. Build-palette swatch fan */
+  const swatchGroup = new THREE.Group();
+  [0xF8F4EE, 0x1B1420, 0xE8437D, 0x4AAFF3, 0x1FA8A0, 0xF5B841].forEach((col, i) => {
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.52, 0.025), std(col, 0.45));
+    const a = (i - 2.5) * 0.29;
+    c.position.set(Math.sin(a) * 0.62, Math.cos(a) * 0.26, 0);
+    c.rotation.z = -a; c.castShadow = true;
+    swatchGroup.add(c);
+  });
+  addArtifact(swatchGroup, new THREE.Vector3(1.42, 1.35, 0.22), new THREE.Euler(0, 0.38, 0), 0.14);
+
+  /* 3. Small PROJECT F30 garage canister (plum + sunny neck + pink cap) */
+  const miniBottle = new THREE.Group();
+  const mbBody = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.20, 0.52, 32), std(0x1B1420, 0.34));
+  mbBody.castShadow = true; miniBottle.add(mbBody);
+  const mbNeck = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.10, 0.14, 24), std(0xF5B841, 0.38));
+  mbNeck.position.y = 0.33; miniBottle.add(mbNeck);
+  const mbCap = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.16, 24), std(0xE8437D, 0.3, 0.15));
+  mbCap.position.y = 0.47; miniBottle.add(mbCap);
+  addArtifact(miniBottle, new THREE.Vector3(0.55, 1.12, 0.68), new THREE.Euler(0, -0.35, 0), 0.25);
+
+  /* 4. PROJECT F30 build card (pink & teal bars + ink line) */
+  const chartTex = canvasTexture(512, 340, (g, w, h) => {
+    g.fillStyle = '#1B1420'; g.fillRect(0, 0, w, h);
+    g.strokeStyle = '#E8437D'; g.lineWidth = 10; g.strokeRect(8, 8, w - 16, h - 16);
+    g.strokeStyle = 'rgba(255,255,255,0.14)'; g.lineWidth = 2;
+    for (let i = 1; i < 5; i++) { g.beginPath(); g.moveTo(20, h * i / 5); g.lineTo(w - 20, h * i / 5); g.stroke(); }
+    [68, 108, 94, 158, 206].forEach((bh, i) => {
+      g.fillStyle = i % 2 === 0 ? '#E8437D' : '#1FA8A0';
+      g.fillRect(52 + i * 86, h - 36 - bh, 46, bh);
+    });
+    g.strokeStyle = '#F5B841'; g.lineWidth = 7; g.beginPath();
+    g.moveTo(60, h - 90); g.bezierCurveTo(180, h - 120, 300, h - 190, 460, h - 252); g.stroke();
+    g.fillStyle = '#FFFFFF'; g.font = 'bold 26px sans-serif'; g.fillText('PROJECT F30', 40, 52);
+    g.fillStyle = '#F375A1'; g.font = '600 22px sans-serif'; g.fillText('328i · Illustrative', 40, 84);
+  });
+  const chartMat = new THREE.MeshStandardMaterial({ map: chartTex, roughness: 0.62 });
+  const chartCard = new THREE.Mesh(new THREE.BoxGeometry(0.82, 0.54, 0.025),
+    [std(0x1B1420, .4), std(0x1B1420, .4), std(0x1B1420, .4), std(0x1B1420, .4), chartMat, chartMat]);
+  chartCard.castShadow = true;
+  addArtifact(chartCard, new THREE.Vector3(-0.34, 1.54, 0.6), new THREE.Euler(-0.12, 0.45, -0.05), 0.34);
+
+  function sizeHero() {
+    const w = card.clientWidth || 800;
+    const h = card.clientHeight || 420;
+    camera.aspect = w / h;
+    camera.position.z = w < 520 ? 8.8 : 7.0;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h, false);
+  }
+  sizeHero();
+  if ('ResizeObserver' in window) new ResizeObserver(sizeHero).observe(card);
+
+  card.addEventListener('pointermove', e => {
+    const r = card.getBoundingClientRect();
+    unboxState.tmx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+    unboxState.tmy = ((e.clientY - r.top) / r.height - 0.5) * 2;
+  }, { passive: true });
+
+  if (!reduced) {
+    ScrollTrigger.create({
+      trigger: card,
+      start: 'top 78%',
+      end: 'bottom 20%',
+      scrub: 0.4,
+      onUpdate: s => { unboxState.progress = 0.28 + s.progress * 0.72; }
+    });
+  }
+
+  new IntersectionObserver(entries => {
+    unboxState.visible = entries[0].isIntersecting;
+  }).observe(card);
+
+  const easeOut = t => 1 - Math.pow(1 - t, 3);
+  const stag = (p, d) => THREE.MathUtils.clamp((p - d) / (1 - d), 0, 1);
+
+  function renderHero(nowMs) {
+    if (!reduced) requestAnimationFrame(renderHero);
+    if (!unboxState.visible && !reduced) return;
+    const t = (nowMs || 0) / 1000;
+    unboxState.mouseX += (unboxState.tmx - unboxState.mouseX) * 0.08;
+    unboxState.mouseY += (unboxState.tmy - unboxState.mouseY) * 0.08;
+
+    const p = easeOut(unboxState.progress);
+    lidPivot.rotation.x = -p * 1.82;
+    lidPivot.position.y = 0.05 + p * 0.45;
+    innerGlow.material.opacity = 0.25 + p * 0.65;
+
+    artifacts.children.forEach(m => {
+      const q = easeOut(stag(unboxState.progress, m.userData.delay));
+      m.position.lerpVectors(new THREE.Vector3(0, 0.08, 0), m.userData.endPos, q);
+      if (!reduced) m.position.y += Math.sin(t * 1.4 + m.userData.delay * 9) * 0.04 * q;
+      m.scale.setScalar(Math.max(q, 0.001));
+      m.rotation.set(m.userData.endRot.x, m.userData.endRot.y + (reduced ? 0 : t * 0.14 * q), m.userData.endRot.z);
+    });
+
+    boxGroup.position.y = -0.4 + (reduced ? 0 : Math.sin(t * 0.9) * 0.035);
+    camera.position.x = unboxState.mouseX * 0.45;
+    camera.position.y = 1.45 - unboxState.mouseY * 0.25;
+    camera.lookAt(0, 0.42, 0);
+    renderer.render(scene, camera);
+  }
+  renderHero(0);
+}
+initHeroThree();
+
+/* ============================================================
+   3D SCENE 2: THE STYLE LAB (PROJECT F30 Bottle + Presets)
+============================================================ */
+function initLabThree() {
+  const stage = document.querySelector('.lab-stage');
+  const canvas = document.getElementById('labCanvas');
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  } catch (_) {
+    return;
+  }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = true;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
+  camera.position.set(0, 0.85, 4.4);
+
+  const key = new THREE.DirectionalLight(0xffffff, 2.3);
+  key.position.set(3, 5, 4); key.castShadow = true; scene.add(key);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xE6D8C8, 1.0));
+  const rim = new THREE.DirectionalLight(0xFCE8F0, 0.8); rim.position.set(-4, 2, -2); scene.add(rim);
+
+  const bottleGroup = new THREE.Group();
+  bottleGroup.position.set(0, -0.62, 0);
+  bottleGroup.scale.setScalar(1.22);
+  scene.add(bottleGroup);
+
+  const pts = [];
+  [[0.001,0],[0.30,0],[0.42,0.03],[0.47,0.14],[0.48,0.38],[0.45,0.62],[0.36,0.80],[0.24,0.92],[0.20,1.02],[0.20,1.12],[0.24,1.16],[0.24,1.24],[0.001,1.24]]
+    .forEach(p => pts.push(new THREE.Vector2(p[0], p[1])));
+  const bottleMat = new THREE.MeshPhysicalMaterial({ color: 0xF8F4EE, roughness: 0.32, clearcoat: 0.55 });
+  const bottleMesh = new THREE.Mesh(new THREE.LatheGeometry(pts, 56), bottleMat);
+  bottleGroup.add(bottleMesh);
+
+  const labelTex = canvasTexture(512, 256, (g, w, h) => {
+    g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, w, h);
+    g.fillStyle = '#E8437D'; g.fillRect(0, 18, w, 12); g.fillRect(0, h - 30, w, 12);
+    g.fillStyle = '#1D1710'; g.font = 'bold 54px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText('PROJECT F30', w / 2, h / 2 - 12);
+    g.fillStyle = '#6E6459'; g.font = 'bold 22px sans-serif';
+    g.fillText('328i · ILLUSTRATIVE', w / 2, h / 2 + 38);
+  });
+  const labelMat = new THREE.MeshStandardMaterial({ color: 0xFFFFFF, map: labelTex, roughness: 0.45 });
+  const label = new THREE.Mesh(new THREE.CylinderGeometry(0.486, 0.486, 0.42, 48, 1, true, -0.75, 1.5), labelMat);
+  label.position.y = 0.42; bottleGroup.add(label);
+
+  const capMat = std(0xE8437D, 0.28, 0.2);
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.245, 0.245, 0.17, 40), capMat);
+  cap.position.y = 1.22; bottleGroup.add(cap);
+
+  const sweep = new THREE.Mesh(new THREE.PlaneGeometry(0.08, 1.65),
+    new THREE.MeshBasicMaterial({ color: 0xE8437D, transparent: true, opacity: 0, side: THREE.DoubleSide }));
+  sweep.position.set(-1.0, 0.65, 0.62); bottleGroup.add(sweep);
+
+  const PRESETS = {
+    street: {
+      body: new THREE.Color(0xF8F4EE), rough: 0.32, opacity: 1, transparent: false, cap: 0xE8437D, label: 0xFFFFFF,
+      pos: 'Street Clean — crisp daily spec',
+      price: 'Illustrative style direction: PROJECT F30 Capsule (Sample A)',
+      standout: 78, trust: 96
+    },
+    track: {
+      body: new THREE.Color(0x1B1420), rough: 0.45, opacity: 1, transparent: false, cap: 0xF5B841, label: 0xF5B841,
+      pos: 'Track Ready — motorsport edge',
+      price: 'Illustrative style direction: PROJECT F30 Capsule (Sample B)',
+      standout: 92, trust: 84
+    },
+    show: {
+      body: new THREE.Color(0x1FA8A0), rough: 0.16, opacity: 0.62, transparent: true, cap: 0xE8437D, label: 0xFAF5EE,
+      pos: 'Show Spec — showground look',
+      price: 'Illustrative style direction: PROJECT F30 Capsule (Sample C)',
+      standout: 95, trust: 76
+    }
+  };
+
+  function applyPreset(name, animate = true) {
+    const p = PRESETS[name];
+    document.querySelectorAll('.preset').forEach(b => b.classList.toggle('active', b.dataset.preset === name));
+    document.getElementById('mPositioning').textContent = p.pos;
+    document.getElementById('mPrice').textContent = p.price;
+    document.getElementById('mStandout').style.width = p.standout + '%';
+    document.getElementById('mTrust').style.width = p.trust + '%';
+    document.getElementById('mStandoutVal').textContent = p.standout + ' / 100';
+    document.getElementById('mTrustVal').textContent = p.trust + ' / 100';
+
+    const dur = animate && !reduced ? 0.75 : 0;
+    gsap.to(bottleMat.color, { r: p.body.r, g: p.body.g, b: p.body.b, duration: dur, ease: 'power2.inOut' });
+    gsap.to(bottleMat, {
+      roughness: p.rough, opacity: p.opacity, duration: dur,
+      onStart: () => { bottleMat.transparent = p.transparent; },
+      onComplete: () => { bottleMat.transparent = p.transparent; bottleMat.needsUpdate = true; }
+    });
+    const cc = new THREE.Color(p.cap), lc = new THREE.Color(p.label);
+    gsap.to(capMat.color, { r: cc.r, g: cc.g, b: cc.b, duration: dur });
+    gsap.to(labelMat.color, { r: lc.r, g: lc.g, b: lc.b, duration: dur });
+    if (animate && !reduced) {
+      gsap.fromTo(bottleGroup.rotation, { y: bottleGroup.rotation.y }, { y: bottleGroup.rotation.y + Math.PI * 2, duration: 0.9, ease: 'power2.inOut' });
+      sweep.position.x = -1.0;
+      gsap.timeline()
+        .to(sweep.material, { opacity: 0.85, duration: 0.14 })
+        .to(sweep.position, { x: 1.0, duration: 0.7, ease: 'power2.inOut' }, 0)
+        .to(sweep.material, { opacity: 0, duration: 0.2 }, 0.6);
+    }
+  }
+
+  document.querySelectorAll('.preset').forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.preset, true)));
+  applyPreset('street', false);
+
+  let labVisible = true, mx = 0, my = 0, tmx = 0, tmy = 0;
+  stage.addEventListener('pointermove', e => {
+    const r = stage.getBoundingClientRect();
+    tmx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+    tmy = ((e.clientY - r.top) / r.height - 0.5) * 2;
+  }, { passive: true });
+
+  function sizeLab() {
+    const w = stage.clientWidth || 500;
+    const h = stage.clientHeight || 460;
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h, false);
+  }
+  sizeLab();
+  if ('ResizeObserver' in window) new ResizeObserver(sizeLab).observe(stage);
+  new IntersectionObserver(entries => { labVisible = entries[0].isIntersecting; }).observe(stage);
+
+  function renderLab(now) {
+    if (!reduced) requestAnimationFrame(renderLab);
+    if (!labVisible && !reduced) return;
+    mx += (tmx - mx) * 0.08;
+    my += (tmy - my) * 0.08;
+    bottleGroup.rotation.y += reduced ? 0 : 0.004;
+    camera.position.x = mx * 0.4;
+    camera.position.y = 0.85 - my * 0.2;
+    camera.lookAt(0, 0.12, 0);
+    renderer.render(scene, camera);
+  }
+  renderLab(0);
+}
+initLabThree();
+
+/* ============================================================
+   OFFERS CAROUSEL (3-up centre card on desktop, 1-card swipe on mobile)
+============================================================ */
+const offersTrack = document.getElementById('offersTrack');
+const offerCards = [...document.querySelectorAll('.offer-card')];
+const carDots = [...document.querySelectorAll('.car-dot')];
+const offersCarousel = document.getElementById('offersCarousel');
+let currentOffer = 0;
+let autoOfferTimer = null;
+
+function setOfferSlide(index) {
+  currentOffer = (index + offerCards.length) % offerCards.length;
+  offerCards.forEach((c, i) => {
+    c.classList.toggle('is-active', i === currentOffer);
+    if (window.innerWidth >= 768) {
+      /* Put active card in centre column on desktop */
+      const prev = (currentOffer + offerCards.length - 1) % offerCards.length;
+      c.style.order = i === prev ? 1 : i === currentOffer ? 2 : 3;
+    } else {
+      c.style.order = '';
+    }
+  });
+  if (window.innerWidth < 768) {
+    offersTrack.style.transform = `translateX(-${currentOffer * 100}%)`;
+  } else {
+    offersTrack.style.transform = '';
+  }
+  carDots.forEach((d, i) => {
+    d.classList.toggle('is-active', i === currentOffer);
+    d.setAttribute('aria-selected', String(i === currentOffer));
+  });
+}
+
+document.getElementById('carPrev').addEventListener('click', () => setOfferSlide(currentOffer - 1));
+document.getElementById('carNext').addEventListener('click', () => setOfferSlide(currentOffer + 1));
+carDots.forEach(d => d.addEventListener('click', () => setOfferSlide(Number(d.dataset.dot))));
+offerCards.forEach(card => {
+  card.addEventListener('click', e => {
+    if (e.target.closest('[data-open-drawer], a')) return;
+    setOfferSlide(Number(card.dataset.slide));
+  });
+});
+
+/* Touch swipe on mobile */
+let swipeStartX = 0;
+offersTrack.addEventListener('touchstart', e => { swipeStartX = e.touches[0].clientX; }, { passive: true });
+offersTrack.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - swipeStartX;
+  if (Math.abs(dx) > 42) setOfferSlide(currentOffer + (dx < 0 ? 1 : -1));
+}, { passive: true });
+
+addEventListener('resize', () => setOfferSlide(currentOffer));
+setOfferSlide(0);
+
+function startCarouselAuto() {
+  if (reduced) return;
+  clearInterval(autoOfferTimer);
+  autoOfferTimer = setInterval(() => setOfferSlide(currentOffer + 1), 32000);
+}
+startCarouselAuto();
+offersCarousel.addEventListener('mouseenter', () => clearInterval(autoOfferTimer));
+offersCarousel.addEventListener('mouseleave', startCarouselAuto);
+offersCarousel.addEventListener('focusin', () => clearInterval(autoOfferTimer));
+offersCarousel.addEventListener('focusout', startCarouselAuto);
+
+/* ============================================================
+   PROCESS PINNED HORIZONTAL SCROLL (desktop fine-pointer >=768px only)
+============================================================ */
+const procTrack = document.getElementById('procTrack');
+const procBarFill = document.getElementById('procBarFill');
+const procStageLabel = document.getElementById('procStageLabel');
+const revPath = document.getElementById('revPath');
+const revDot = document.getElementById('revDot');
+const pathLen = revPath.getTotalLength();
+
+function updateCurve(p) {
+  const clamped = Math.max(0, Math.min(1, p));
+  procBarFill.style.width = `${25 + clamped * 75}%`;
+  const stageNum = Math.min(4, Math.floor(clamped * 3.99) + 1);
+  procStageLabel.textContent = `0${stageNum} — 04`;
+  revPath.style.strokeDashoffset = (1 - clamped) * 1200;
+  const pt = revPath.getPointAtLength(clamped * pathLen);
+  revDot.setAttribute('cx', pt.x);
+  revDot.setAttribute('cy', pt.y);
+}
+
+if (reduced) {
+  updateCurve(1);
+} else {
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 768px) and (pointer: fine)', () => {
+    const amt = () => Math.max(0, procTrack.scrollWidth - innerWidth + 48);
+    const tween = gsap.to(procTrack, {
+      x: () => -amt(),
+      ease: 'none',
+      scrollTrigger: {
+        trigger: '#process',
+        start: 'top 10%',
+        end: () => '+=' + amt(),
+        scrub: 0.45,
+        pin: '.proc-pin',
+        anticipatePin: 1,
+        invalidateOnRefresh: true,
+        onUpdate: s => updateCurve(s.progress)
+      }
+    });
+    return () => { tween.scrollTrigger && tween.scrollTrigger.kill(); gsap.set(procTrack, { x: 0 }); };
+  });
+  mm.add('(max-width: 767px), (pointer: coarse)', () => {
+    const st = ScrollTrigger.create({
+      trigger: '#process',
+      start: 'top 65%',
+      end: 'bottom 75%',
+      scrub: 0.4,
+      onUpdate: s => updateCurve(s.progress)
+    });
+    return () => st.kill();
+  });
+}
+
+/* ============================================================
+   BEFORE / AFTER TABS
+============================================================ */
+const BA_DATA = {
+  yt: {
+    beforeTitle: 'One YouTube link in bio',
+    beforeRows: [
+      { text: 'Single link with zero context on the F30 build', badge: 'Easy to miss', cls: 'warn', tilt: 'tilted-a' },
+      { text: 'Viewers jump between Instagram & YouTube', badge: 'Scattered', cls: 'warn', tilt: 'tilted-b' },
+      { text: 'No intro to @prachichavda or @creators.at.collective', badge: 'No overview', cls: 'warn', tilt: 'tilted-a' }
+    ],
+    afterTitle: 'One home for Project F30 & links',
+    afterRows: [
+      { text: 'Watch Project F30 linked right from the hero', badge: 'YouTube ready', cls: 'ok' },
+      { text: 'Automobile, motorsports & lifestyle in one hub', badge: 'Connected', cls: 'pink' },
+      { text: 'Instagram (@prachichavda) & YouTube side by side', badge: 'Organised', cls: 'ok' }
+    ]
+  },
+  build: {
+    beforeTitle: 'No home for the F30 build',
+    beforeRows: [
+      { text: 'Build clips buried inside chronological feeds', badge: 'Hard to trace', cls: 'warn', tilt: 'tilted-a' },
+      { text: 'New visitors unsure where PROJECT F30 begins', badge: 'No order', cls: 'warn', tilt: 'tilted-b' },
+      { text: 'BMW F30 328i journey split across platforms', badge: 'Fragmented', cls: 'warn', tilt: 'tilted-a' }
+    ],
+    afterTitle: 'Dedicated stage for PROJECT F30',
+    afterRows: [
+      { text: '01 The car -> 04 The drive mapped in sequence', badge: 'Chapter flow', cls: 'ok' },
+      { text: 'Direct path to @lifeandcarswithprachi series', badge: 'PROJECT F30', cls: 'pink' },
+      { text: 'Sample Style Lab directions previewed on page', badge: 'Interactive', cls: 'ok' }
+    ]
+  },
+  dm: {
+    beforeTitle: 'Collabs in DM chaos',
+    beforeRows: [
+      { text: '@brand_sample: "collab?"', badge: 'Unread', cls: 'warn', tilt: 'tilted-a' },
+      { text: '@event_sample: "dates & brief?"', badge: 'Buried', cls: 'warn', tilt: 'tilted-b' },
+      { text: 'Missing company, collab type, or contact details', badge: 'No brief', cls: 'warn', tilt: 'tilted-a' }
+    ],
+    afterTitle: 'One structured brand collab drawer',
+    afterRows: [
+      { text: 'Collab type tagged: Brand collab / Event / Content', badge: 'Tagged', cls: 'ok' },
+      { text: 'Company, brief & message captured clearly', badge: 'Clear brief', cls: 'pink' },
+      { text: 'Consent checked · Ready for Prachi Chavda', badge: 'Sample flow', cls: 'ok' }
+    ]
+  }
+};
+
+const baPanels = document.getElementById('baPanels');
+function renderBA(key) {
+  const d = BA_DATA[key];
+  baPanels.innerHTML = `
+    <article class="ba-card ba-card--before">
+      <span class="ba-pill-label before">Before</span>
+      <h3>${d.beforeTitle}</h3>
+      <div class="ba-mock">
+        ${d.beforeRows.map(r => `<div class="mock-row ${r.tilt}"><span>${r.text}</span><span class="mock-badge ${r.cls}">${r.badge}</span></div>`).join('')}
+      </div>
+    </article>
+    <article class="ba-card ba-card--after">
+      <span class="ba-pill-label after">After</span>
+      <h3>${d.afterTitle}</h3>
+      <div class="ba-mock">
+        ${d.afterRows.map(r => `<div class="mock-row"><span>${r.text}</span><span class="mock-badge ${r.cls}">${r.badge}</span></div>`).join('')}
+      </div>
+    </article>
+  `;
+}
+
+document.querySelectorAll('.ba-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.ba-tab').forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    renderBA(btn.dataset.ba);
+  });
+});
+renderBA('yt');
+
+/* ============================================================
+   FAQ SINGLE-OPEN ACCORDION
+============================================================ */
+const faqItems = [...document.querySelectorAll('.faq-item')];
+faqItems.forEach(item => {
+  const btn = item.querySelector('.faq-btn');
+  btn.addEventListener('click', () => {
+    const willOpen = !item.classList.contains('is-open');
+    faqItems.forEach(other => {
+      other.classList.remove('is-open');
+      other.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+    });
+    if (willOpen) {
+      item.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+/* ============================================================
+   REUSED 4-STEP INTAKE DRAWER + VALIDATION + DPDP CONSENT
+============================================================ */
+const drawer = document.getElementById('drawer');
+const backdrop = document.getElementById('backdrop');
+const dTitle = document.getElementById('dTitle');
+const dKicker = document.getElementById('dKicker');
+const dError = document.getElementById('dError');
+const dots = document.querySelectorAll('#dDots i');
+const offerChips = document.querySelectorAll('#offerChips .chip');
+
+const fName = document.getElementById('fName');
+const fBrand = document.getElementById('fBrand');
+const fPhone = document.getElementById('fPhone');
+const fEmail = document.getElementById('fEmail');
+const fConsent = document.getElementById('fConsent');
+
+let step = 1;
+let lastFocus = null;
+
+const TITLES = {
+  'Brand collab': 'Brand collab enquiry',
+  'Event': 'Event collab enquiry',
+  'Content': 'Content collab enquiry',
+  'Other': 'Collab enquiry'
+};
+
+function selectOfferChip(offerName) {
+  offerChips.forEach(c => c.classList.toggle('sel', c.dataset.offer === offerName));
+  dTitle.textContent = TITLES[offerName] || TITLES['Brand collab'];
+  dKicker.textContent = 'Brand Collab';
+}
+
+offerChips.forEach(c => c.addEventListener('click', () => selectOfferChip(c.dataset.offer)));
+
+function clearInvalid() {
+  dError.textContent = '';
+  [fName, fBrand, fPhone, fEmail].forEach(el => el.removeAttribute('aria-invalid'));
+}
+
+function showStep(n) {
+  step = n;
+  clearInvalid();
+  document.querySelectorAll('.d-step').forEach(s => s.classList.toggle('active', +s.dataset.step === n));
+  dots.forEach((d, i) => d.classList.toggle('on', i < n));
+  document.getElementById('dBack').style.visibility = n === 1 ? 'hidden' : 'visible';
+  document.getElementById('dNext').textContent = n === 4 ? 'Submit Enquiry' : 'Continue';
+  const focusEl = document.querySelector('.d-step.active input, .d-step.active textarea');
+  if (focusEl) setTimeout(() => focusEl.focus(), 220);
+}
+
+function openDrawer(path = 'Brand collab') {
+  lastFocus = document.activeElement;
+  selectOfferChip(path);
+  document.getElementById('dForm').style.display = 'flex';
+  document.getElementById('dSuccess').classList.remove('active');
+  document.getElementById('dDots').style.display = 'flex';
+  showStep(1);
+  drawer.classList.add('open');
+  backdrop.classList.add('open');
+  drawer.setAttribute('aria-hidden', 'false');
+  if (lenis) lenis.stop();
+}
+
+function closeDrawer() {
+  drawer.classList.remove('open');
+  backdrop.classList.remove('open');
+  drawer.setAttribute('aria-hidden', 'true');
+  if (lenis) lenis.start();
+  if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+}
+
+document.querySelectorAll('[data-open-drawer]').forEach(btn => {
+  btn.addEventListener('click', () => openDrawer(btn.dataset.path || 'Brand collab'));
+});
+document.getElementById('dClose').addEventListener('click', closeDrawer);
+document.getElementById('dDone').addEventListener('click', closeDrawer);
+backdrop.addEventListener('click', closeDrawer);
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (drawer.classList.contains('open')) {
+      closeDrawer();
+    } else {
+      faqItems.forEach(item => {
+        item.classList.remove('is-open');
+        item.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+    }
+  }
+});
+
+document.getElementById('dBack').addEventListener('click', () => {
+  if (step > 1) showStep(step - 1);
+});
+
+function cleanIndianPhone(raw) {
+  let digits = raw.replace(/[\s\-()]/g, '');
+  if (digits.startsWith('+91')) digits = digits.slice(3);
+  else if (digits.startsWith('91') && digits.length === 12) digits = digits.slice(2);
+  else if (digits.startsWith('0') && digits.length === 11) digits = digits.slice(1);
+  return digits;
+}
+
+document.getElementById('dNext').addEventListener('click', () => {
+  clearInvalid();
+  if (step === 1) {
+    if (fName.value.trim().length < 2) {
+      fName.setAttribute('aria-invalid', 'true');
+      dError.textContent = 'Please enter your full name.';
+      fName.focus();
+      return;
+    }
+    showStep(2);
+    return;
+  }
+  if (step < 4) {
+    showStep(step + 1);
+    return;
+  }
+
+  /* Step 4 validation: 10-digit Indian mobile, valid email, DPDP consent checkbox */
+  const phoneDigits = cleanIndianPhone(fPhone.value.trim());
+  if (!/^[6-9]\d{9}$/.test(phoneDigits)) {
+    fPhone.setAttribute('aria-invalid', 'true');
+    dError.textContent = 'Enter a valid 10-digit Indian mobile number (starting 6–9).';
+    fPhone.focus();
+    return;
+  }
+  if (!EMAIL_RE.test(fEmail.value.trim())) {
+    fEmail.setAttribute('aria-invalid', 'true');
+    dError.textContent = 'Enter a valid email address.';
+    fEmail.focus();
+    return;
+  }
+  if (!fConsent.checked) {
+    dError.textContent = 'Please tick the consent box before submitting.';
+    fConsent.focus();
+    return;
+  }
+
+  document.getElementById('dForm').style.display = 'none';
+  document.getElementById('dDots').style.display = 'none';
+  document.getElementById('dSuccess').classList.add('active');
+  if (!reduced) {
+    gsap.fromTo('#dSuccess .tick', { scale: 0.4, rotate: -14 }, { scale: 1, rotate: 0, duration: 0.55, ease: 'back.out(2.1)' });
+  }
+});
+</script>
+</body>
+</html>
